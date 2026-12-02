@@ -1,0 +1,142 @@
+[
+ {
+  "id": "pp_tomatoatsuma",
+  "name": "苫東厚真発電所",
+  "operator": "北海道電力",
+  "fuel_type": "coal",
+  "capacity_mw": 1650,
+  "location": {
+   "lat": 42.6,
+   "lon": 141.83,
+   "precision": "estimated"
+  },
+  "status": "operating",
+  "source_id": "src_sample"
+ },
+ {
+  "id": "pp_sunagawa",
+  "name": "砂川発電所",
+  "operator": "北海道電力",
+  "fuel_type": "coal",
+  "capacity_mw": 250,
+  "location": {
+   "lat": 43.48,
+   "lon": 141.9,
+   "precision": "estimated"
+  },
+  "status": "operating",
+  "source_id": "src_sample"
+ },
+ {
+  "id": "pp_ishikari",
+  "name": "石狩湾新港発電所",
+  "operator": "北海道電力",
+  "fuel_type": "lng",
+  "capacity_mw": 569,
+  "location": {
+   "lat": 43.22,
+   "lon": 141.27,
+   "precision": "estimated"
+  },
+  "status": "operating",
+  "source_id": "src_sample"
+ },
+ {
+  "id": "pp_shiriuchi",
+  "name": "知内発電所",
+  "operator": "北海道電力",
+  "fuel_type": "oil",
+  "capacity_mw": 700,
+  "location": {
+   "lat": 41.58,
+   "lon": 140.4,
+   "precision": "estimated"
+  },
+  "status": "operating",
+  "source_id": "src_sample"
+ },
+ {
+  "id": "pp_tomari",
+  "name": "泊発電所",
+  "operator": "北海道電力",
+  "fuel_type": "nuclear",
+  "capacity_mw": 2070,
+  "location": {
+   "lat": 43.04,
+   "lon": 140.51,
+   "precision": "estimated"
+  },
+  "status": "suspended",
+  "source_id": "src_sample"
+ },
+ {
+  "id": "pp_kyogoku",
+  "name": "京極発電所",
+  "operator": "北海道電力",
+  "fuel_type": "hydro",
+  "capacity_mw": 400,
+  "location": {
+   "lat": 42.87,
+   "lon": 140.88,
+   "precision": "estimated"
+  },
+  "status": "operating",
+  "source_id": "src_sample"
+ },
+ {
+  "id": "pp_mori",
+  "name": "森発電所",
+  "operator": "北海道電力",
+  "fuel_type": "geothermal",
+  "capacity_mw": 25,
+  "location": {
+   "lat": 42.06,
+   "lon": 140.55,
+   "precision": "estimated"
+  },
+  "status": "operating",
+  "source_id": "src_sample"
+ },
+ {
+  "id": "pp_muroran_bio",
+  "name": "室蘭バイオマス発電所（仮）",
+  "operator": "（ダミー）",
+  "fuel_type": "biomass",
+  "capacity_mw": 75,
+  "location": {
+   "lat": 42.33,
+   "lon": 140.97,
+   "precision": "estimated"
+  },
+  "status": "operating",
+  "source_id": "src_sample"
+ },
+ {
+  "id": "pp_soya_wind",
+  "name": "宗谷岬ウインドファーム",
+  "operator": "（ダミー）",
+  "fuel_type": "wind",
+  "capacity_mw": 57,
+  "location": {
+   "lat": 45.5,
+   "lon": 141.93,
+   "precision": "estimated"
+  },
+  "status": "operating",
+  "source_id": "src_sample"
+ },
+ {
+  "id": "pp_abira_solar",
+  "name": "苫東安平ソーラーパーク（仮）",
+  "operator": "（ダミー）",
+  "fuel_type": "solar",
+  "capacity_mw": 111,
+  "location": {
+   "lat": 42.65,
+   "lon": 141.85,
+   "precision": "estimated"
+  },
+  "status": "operating",
+  "source_id": "src_sample"
+ }
+]

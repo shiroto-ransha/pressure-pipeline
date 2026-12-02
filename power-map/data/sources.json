@@ -1,0 +1,42 @@
+[
+ {
+  "id": "src_sample",
+  "title": "PoC用ダミーデータ",
+  "publisher": "ダミー",
+  "period": "2025-11〜2026-10",
+  "retrieved_at": "2026-12-02",
+  "url": ""
+ },
+ {
+  "id": "src_occto",
+  "title": "ユニット別発電実績公開（ダミー値）",
+  "publisher": "電力広域的運営推進機関",
+  "period": "2025-11〜2026-10",
+  "retrieved_at": "2026-12-02",
+  "url": "https://www.occto.or.jp/occtosystem2/files/20240326_yhks.pdf"
+ },
+ {
+  "id": "src_enecho",
+  "title": "電力調査統計（ダミー値）",
+  "publisher": "資源エネルギー庁",
+  "period": "2025-11〜2026-10",
+  "retrieved_at": "2026-12-02",
+  "url": ""
+ },
+ {
+  "id": "src_port",
+  "title": "港湾統計 年報（ダミー値）",
+  "publisher": "国土交通省",
+  "period": "2025",
+  "retrieved_at": "2026-12-02",
+  "url": ""
+ },
+ {
+  "id": "src_operator",
+  "title": "事業者公表資料（ダミー）",
+  "publisher": "ダミー",
+  "period": "2025",
+  "retrieved_at": "2026-12-02",
+  "url": ""
+ }
+]

@@ -1,0 +1,953 @@
+[
+ {
+  "plant_id": "hokkaido_total",
+  "month": "2025-11",
+  "shares": {
+   "coal": 0.4416,
+   "lng": 0.1291,
+   "oil": 0.0883,
+   "hydro": 0.1581,
+   "wind": 0.1028,
+   "solar": 0.0365,
+   "geothermal": 0.0043,
+   "biomass": 0.0393,
+   "nuclear": 0.0
+  },
+  "generation_mwh": 2796500,
+  "source_id": "src_enecho"
+ },
+ {
+  "plant_id": "hokkaido_total",
+  "month": "2025-12",
+  "shares": {
+   "coal": 0.4695,
+   "lng": 0.1372,
+   "oil": 0.0939,
+   "hydro": 0.1388,
+   "wind": 0.0903,
+   "solar": 0.032,
+   "geothermal": 0.0038,
+   "biomass": 0.0345,
+   "nuclear": 0.0
+  },
+  "generation_mwh": 3184500,
+  "source_id": "src_enecho"
+ },
+ {
+  "plant_id": "hokkaido_total",
+  "month": "2026-01",
+  "shares": {
+   "coal": 0.4695,
+   "lng": 0.1372,
+   "oil": 0.0939,
+   "hydro": 0.1388,
+   "wind": 0.0903,
+   "solar": 0.032,
+   "geothermal": 0.0038,
+   "biomass": 0.0345,
+   "nuclear": 0.0
+  },
+  "generation_mwh": 3184500,
+  "source_id": "src_enecho"
+ },
+ {
+  "plant_id": "hokkaido_total",
+  "month": "2026-02",
+  "shares": {
+   "coal": 0.4695,
+   "lng": 0.1372,
+   "oil": 0.0939,
+   "hydro": 0.1388,
+   "wind": 0.0903,
+   "solar": 0.032,
+   "geothermal": 0.0038,
+   "biomass": 0.0345,
+   "nuclear": 0.0
+  },
+  "generation_mwh": 3184500,
+  "source_id": "src_enecho"
+ },
+ {
+  "plant_id": "hokkaido_total",
+  "month": "2026-03",
+  "shares": {
+   "coal": 0.4353,
+   "lng": 0.1273,
+   "oil": 0.0871,
+   "hydro": 0.1558,
+   "wind": 0.1014,
+   "solar": 0.0501,
+   "geothermal": 0.0042,
+   "biomass": 0.0388,
+   "nuclear": 0.0
+  },
+  "generation_mwh": 2836691,
+  "source_id": "src_enecho"
+ },
+ {
+  "plant_id": "hokkaido_total",
+  "month": "2026-04",
+  "shares": {
+   "coal": 0.4011,
+   "lng": 0.1173,
+   "oil": 0.0802,
+   "hydro": 0.2365,
+   "wind": 0.0598,
+   "solar": 0.0655,
+   "geothermal": 0.0039,
+   "biomass": 0.0357,
+   "nuclear": 0.0
+  },
+  "generation_mwh": 3078769,
+  "source_id": "src_enecho"
+ },
+ {
+  "plant_id": "hokkaido_total",
+  "month": "2026-05",
+  "shares": {
+   "coal": 0.3968,
+   "lng": 0.116,
+   "oil": 0.0794,
+   "hydro": 0.234,
+   "wind": 0.0591,
+   "solar": 0.0754,
+   "geothermal": 0.0039,
+   "biomass": 0.0354,
+   "nuclear": 0.0
+  },
+  "generation_mwh": 3111614,
+  "source_id": "src_enecho"
+ },
+ {
+  "plant_id": "hokkaido_total",
+  "month": "2026-06",
+  "shares": {
+   "coal": 0.3972,
+   "lng": 0.1161,
+   "oil": 0.0794,
+   "hydro": 0.2342,
+   "wind": 0.0592,
+   "solar": 0.0746,
+   "geothermal": 0.0039,
+   "biomass": 0.0354,
+   "nuclear": 0.0
+  },
+  "generation_mwh": 3108926,
+  "source_id": "src_enecho"
+ },
+ {
+  "plant_id": "hokkaido_total",
+  "month": "2026-07",
+  "shares": {
+   "coal": 0.4433,
+   "lng": 0.1296,
+   "oil": 0.0887,
+   "hydro": 0.1587,
+   "wind": 0.0661,
+   "solar": 0.0698,
+   "geothermal": 0.0043,
+   "biomass": 0.0395,
+   "nuclear": 0.0
+  },
+  "generation_mwh": 2785424,
+  "source_id": "src_enecho"
+ },
+ {
+  "plant_id": "hokkaido_total",
+  "month": "2026-08",
+  "shares": {
+   "coal": 0.4535,
+   "lng": 0.1326,
+   "oil": 0.0907,
+   "hydro": 0.1623,
+   "wind": 0.0676,
+   "solar": 0.0485,
+   "geothermal": 0.0044,
+   "biomass": 0.0404,
+   "nuclear": 0.0
+  },
+  "generation_mwh": 2723157,
+  "source_id": "src_enecho"
+ },
+ {
+  "plant_id": "hokkaido_total",
+  "month": "2026-09",
+  "shares": {
+   "coal": 0.4586,
+   "lng": 0.1341,
+   "oil": 0.0917,
+   "hydro": 0.1641,
+   "wind": 0.0683,
+   "solar": 0.0379,
+   "geothermal": 0.0045,
+   "biomass": 0.0408,
+   "nuclear": 0.0
+  },
+  "generation_mwh": 2693000,
+  "source_id": "src_enecho"
+ },
+ {
+  "plant_id": "hokkaido_total",
+  "month": "2026-10",
+  "shares": {
+   "coal": 0.4586,
+   "lng": 0.1341,
+   "oil": 0.0917,
+   "hydro": 0.1641,
+   "wind": 0.0683,
+   "solar": 0.0379,
+   "geothermal": 0.0045,
+   "biomass": 0.0408,
+   "nuclear": 0.0
+  },
+  "generation_mwh": 2693000,
+  "source_id": "src_enecho"
+ },
+ {
+  "plant_id": "pp_tomatoatsuma",
+  "month": "2025-11",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 629351,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomatoatsuma",
+  "month": "2025-12",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 761846,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomatoatsuma",
+  "month": "2026-01",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 761846,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomatoatsuma",
+  "month": "2026-02",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 761846,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomatoatsuma",
+  "month": "2026-03",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 629351,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomatoatsuma",
+  "month": "2026-04",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 629351,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomatoatsuma",
+  "month": "2026-05",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 629351,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomatoatsuma",
+  "month": "2026-06",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 629351,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomatoatsuma",
+  "month": "2026-07",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 629351,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomatoatsuma",
+  "month": "2026-08",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 629351,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomatoatsuma",
+  "month": "2026-09",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 629351,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomatoatsuma",
+  "month": "2026-10",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 629351,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_sunagawa",
+  "month": "2025-11",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 95356,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_sunagawa",
+  "month": "2025-12",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 115431,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_sunagawa",
+  "month": "2026-01",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 115431,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_sunagawa",
+  "month": "2026-02",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 115431,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_sunagawa",
+  "month": "2026-03",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 95356,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_sunagawa",
+  "month": "2026-04",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 95356,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_sunagawa",
+  "month": "2026-05",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 95356,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_sunagawa",
+  "month": "2026-06",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 95356,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_sunagawa",
+  "month": "2026-08",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 95356,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_sunagawa",
+  "month": "2026-09",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 95356,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_sunagawa",
+  "month": "2026-10",
+  "shares": {
+   "coal": 1.0
+  },
+  "generation_mwh": 95356,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_ishikari",
+  "month": "2025-11",
+  "shares": {
+   "lng": 1.0
+  },
+  "generation_mwh": 217031,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_ishikari",
+  "month": "2025-12",
+  "shares": {
+   "lng": 1.0
+  },
+  "generation_mwh": 262722,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_ishikari",
+  "month": "2026-01",
+  "shares": {
+   "lng": 1.0
+  },
+  "generation_mwh": 262722,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_ishikari",
+  "month": "2026-02",
+  "shares": {
+   "lng": 1.0
+  },
+  "generation_mwh": 262722,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_ishikari",
+  "month": "2026-03",
+  "shares": {
+   "lng": 1.0
+  },
+  "generation_mwh": 217031,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_ishikari",
+  "month": "2026-04",
+  "shares": {
+   "lng": 1.0
+  },
+  "generation_mwh": 217031,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_ishikari",
+  "month": "2026-05",
+  "shares": {
+   "lng": 1.0
+  },
+  "generation_mwh": 217031,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_ishikari",
+  "month": "2026-06",
+  "shares": {
+   "lng": 1.0
+  },
+  "generation_mwh": 217031,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_ishikari",
+  "month": "2026-07",
+  "shares": {
+   "lng": 1.0
+  },
+  "generation_mwh": 217031,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_ishikari",
+  "month": "2026-08",
+  "shares": {
+   "lng": 1.0
+  },
+  "generation_mwh": 217031,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_ishikari",
+  "month": "2026-09",
+  "shares": {
+   "lng": 1.0
+  },
+  "generation_mwh": 217031,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_ishikari",
+  "month": "2026-10",
+  "shares": {
+   "lng": 1.0
+  },
+  "generation_mwh": 217031,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_shiriuchi",
+  "month": "2025-11",
+  "shares": {
+   "oil": 1.0
+  },
+  "generation_mwh": 266998,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_shiriuchi",
+  "month": "2025-12",
+  "shares": {
+   "oil": 1.0
+  },
+  "generation_mwh": 323208,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_shiriuchi",
+  "month": "2026-01",
+  "shares": {
+   "oil": 1.0
+  },
+  "generation_mwh": 323208,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_shiriuchi",
+  "month": "2026-02",
+  "shares": {
+   "oil": 1.0
+  },
+  "generation_mwh": 323208,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_shiriuchi",
+  "month": "2026-03",
+  "shares": {
+   "oil": 1.0
+  },
+  "generation_mwh": 266998,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_shiriuchi",
+  "month": "2026-04",
+  "shares": {
+   "oil": 1.0
+  },
+  "generation_mwh": 266998,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_shiriuchi",
+  "month": "2026-05",
+  "shares": {
+   "oil": 1.0
+  },
+  "generation_mwh": 266998,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_shiriuchi",
+  "month": "2026-06",
+  "shares": {
+   "oil": 1.0
+  },
+  "generation_mwh": 266998,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_shiriuchi",
+  "month": "2026-07",
+  "shares": {
+   "oil": 1.0
+  },
+  "generation_mwh": 266998,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_shiriuchi",
+  "month": "2026-08",
+  "shares": {
+   "oil": 1.0
+  },
+  "generation_mwh": 266998,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_shiriuchi",
+  "month": "2026-09",
+  "shares": {
+   "oil": 1.0
+  },
+  "generation_mwh": 266998,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_shiriuchi",
+  "month": "2026-10",
+  "shares": {
+   "oil": 1.0
+  },
+  "generation_mwh": 266998,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomari",
+  "month": "2025-11",
+  "shares": {
+   "nuclear": 1.0
+  },
+  "generation_mwh": 0,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomari",
+  "month": "2025-12",
+  "shares": {
+   "nuclear": 1.0
+  },
+  "generation_mwh": 0,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomari",
+  "month": "2026-01",
+  "shares": {
+   "nuclear": 1.0
+  },
+  "generation_mwh": 0,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomari",
+  "month": "2026-02",
+  "shares": {
+   "nuclear": 1.0
+  },
+  "generation_mwh": 0,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomari",
+  "month": "2026-03",
+  "shares": {
+   "nuclear": 1.0
+  },
+  "generation_mwh": 0,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomari",
+  "month": "2026-04",
+  "shares": {
+   "nuclear": 1.0
+  },
+  "generation_mwh": 0,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomari",
+  "month": "2026-05",
+  "shares": {
+   "nuclear": 1.0
+  },
+  "generation_mwh": 0,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomari",
+  "month": "2026-06",
+  "shares": {
+   "nuclear": 1.0
+  },
+  "generation_mwh": 0,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomari",
+  "month": "2026-07",
+  "shares": {
+   "nuclear": 1.0
+  },
+  "generation_mwh": 0,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomari",
+  "month": "2026-08",
+  "shares": {
+   "nuclear": 1.0
+  },
+  "generation_mwh": 0,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomari",
+  "month": "2026-09",
+  "shares": {
+   "nuclear": 1.0
+  },
+  "generation_mwh": 0,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_tomari",
+  "month": "2026-10",
+  "shares": {
+   "nuclear": 1.0
+  },
+  "generation_mwh": 0,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_kyogoku",
+  "month": "2025-11",
+  "shares": {
+   "hydro": 1.0
+  },
+  "generation_mwh": 136510,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_kyogoku",
+  "month": "2025-12",
+  "shares": {
+   "hydro": 1.0
+  },
+  "generation_mwh": 136510,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_kyogoku",
+  "month": "2026-01",
+  "shares": {
+   "hydro": 1.0
+  },
+  "generation_mwh": 136510,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_kyogoku",
+  "month": "2026-02",
+  "shares": {
+   "hydro": 1.0
+  },
+  "generation_mwh": 136510,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_kyogoku",
+  "month": "2026-03",
+  "shares": {
+   "hydro": 1.0
+  },
+  "generation_mwh": 136510,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_kyogoku",
+  "month": "2026-04",
+  "shares": {
+   "hydro": 1.0
+  },
+  "generation_mwh": 224840,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_kyogoku",
+  "month": "2026-05",
+  "shares": {
+   "hydro": 1.0
+  },
+  "generation_mwh": 224840,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_kyogoku",
+  "month": "2026-06",
+  "shares": {
+   "hydro": 1.0
+  },
+  "generation_mwh": 224840,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_kyogoku",
+  "month": "2026-07",
+  "shares": {
+   "hydro": 1.0
+  },
+  "generation_mwh": 136510,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_kyogoku",
+  "month": "2026-08",
+  "shares": {
+   "hydro": 1.0
+  },
+  "generation_mwh": 136510,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_kyogoku",
+  "month": "2026-09",
+  "shares": {
+   "hydro": 1.0
+  },
+  "generation_mwh": 136510,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_kyogoku",
+  "month": "2026-10",
+  "shares": {
+   "hydro": 1.0
+  },
+  "generation_mwh": 136510,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_abira_solar",
+  "month": "2025-11",
+  "shares": {
+   "solar": 1.0
+  },
+  "generation_mwh": 26740,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_abira_solar",
+  "month": "2025-12",
+  "shares": {
+   "solar": 1.0
+  },
+  "generation_mwh": 26740,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_abira_solar",
+  "month": "2026-01",
+  "shares": {
+   "solar": 1.0
+  },
+  "generation_mwh": 26740,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_abira_solar",
+  "month": "2026-02",
+  "shares": {
+   "solar": 1.0
+  },
+  "generation_mwh": 26740,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_abira_solar",
+  "month": "2026-03",
+  "shares": {
+   "solar": 1.0
+  },
+  "generation_mwh": 37276,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_abira_solar",
+  "month": "2026-04",
+  "shares": {
+   "solar": 1.0
+  },
+  "generation_mwh": 52895,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_abira_solar",
+  "month": "2026-05",
+  "shares": {
+   "solar": 1.0
+  },
+  "generation_mwh": 61506,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_abira_solar",
+  "month": "2026-06",
+  "shares": {
+   "solar": 1.0
+  },
+  "generation_mwh": 60801,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_abira_solar",
+  "month": "2026-07",
+  "shares": {
+   "solar": 1.0
+  },
+  "generation_mwh": 50969,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_abira_solar",
+  "month": "2026-08",
+  "shares": {
+   "solar": 1.0
+  },
+  "generation_mwh": 34646,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_abira_solar",
+  "month": "2026-09",
+  "shares": {
+   "solar": 1.0
+  },
+  "generation_mwh": 26740,
+  "source_id": "src_occto"
+ },
+ {
+  "plant_id": "pp_abira_solar",
+  "month": "2026-10",
+  "shares": {
+   "solar": 1.0
+  },
+  "generation_mwh": 26740,
+  "source_id": "src_occto"
+ }
+]

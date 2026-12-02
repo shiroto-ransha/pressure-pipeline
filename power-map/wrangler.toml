@@ -1,0 +1,7 @@
+# Cloudflare Workers の静的アセット配信の設定（PoC。まだデプロイしない）。
+# Worker スクリプトを持たないため、静的アセットへのリクエストは無料枠の1日10万件に数えられない。
+name = "hokkaido-power-map"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "./site"

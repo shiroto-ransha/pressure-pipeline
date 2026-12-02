@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>北海道電源マップ（PoC）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;700&family=Zen+Old+Mincho:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+  /* 北のよはく編集室 配色B「ハスカップと白樺」— 見た目のみ適用（設計書 §5） */
+  :root {
+    --ground: #EEEAE3; --paper: #E9E2D9; --ink: #2A2420; --ink-muted: #655C55;
+    --grid-minor: #E5DDD9; --grid-major: #DCCFCF; --accent: #6E2C58;
+    --serif: "Zen Old Mincho", serif; --sans: "Zen Kaku Gothic New", sans-serif; --mono: "DM Mono", monospace;
+  }
+  * { box-sizing: border-box; border-radius: 0; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background-color: var(--ground);
+    background-image:
+      linear-gradient(var(--grid-major) 1px, transparent 1px), linear-gradient(90deg, var(--grid-major) 1px, transparent 1px),
+      linear-gradient(var(--grid-minor) 1px, transparent 1px), linear-gradient(90deg, var(--grid-minor) 1px, transparent 1px);
+    background-size: 96px 96px, 96px 96px, 16px 16px, 16px 16px;
+    color: var(--ink); font: 16px/2 var(--sans);
+    display: grid; grid-template-rows: auto 1fr auto; min-height: 100vh;
+  }
+  a { color: inherit; text-decoration: none; } a:hover { opacity: .7; }
+  header { padding: 8px 16px; border-bottom: 1px solid var(--ink); display: flex; gap: 16px; align-items: baseline; flex-wrap: wrap; }
+  h1 { font: 600 28px/1.4 var(--serif); margin: 0; }
+  .poc { font-size: 12px; color: var(--ink-muted); }
+  main { display: grid; grid-template-columns: 1fr 384px; min-height: 0; }
+  #map { position: relative; min-height: 480px; border-right: 1px solid var(--ink); }
+  aside { padding: 16px; overflow-y: auto; background: var(--ground); display: flex; flex-direction: column; gap: 32px; }
+  h2 { font: 600 20px/1.4 var(--serif); margin: 0 0 16px; }
+  h3 { font: 700 14px/1.6 var(--sans); margin: 16px 0 8px; }
+  .muted { color: var(--ink-muted); font-size: 15px; }
+  .mono { font-family: var(--mono); }
+  .label { font-size: 12px; color: var(--ink-muted); }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: 0 16px; margin: 0; font-size: 15px; }
+  dt { color: var(--ink-muted); }
+  dd { margin: 0; }
+  select { font: 14px var(--mono); background: var(--ground); color: var(--ink); border: 1px solid var(--ink); padding: 0 8px; }
+  .bar { display: flex; height: 24px; border: 1px solid var(--ink); margin: 8px 0; }
+  .bar > button { border: 0; padding: 0; cursor: pointer; font: 12px var(--mono); overflow: hidden; }
+  .bar > button + button { border-left: 1px solid var(--ink); }
+  .bar > button.sel { outline: 2px solid var(--accent); outline-offset: -2px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  td { padding: 0 8px 0 0; border-bottom: 1px solid var(--grid-major); }
+  td.num { text-align: right; font-family: var(--mono); }
+  .route { border: 1px solid var(--ink); padding: 8px 16px; margin-bottom: 8px; cursor: pointer; background: var(--ground); width: 100%; text-align: left; font: inherit; color: inherit; }
+  .route.sel { border-color: var(--accent); }
+  .route.sel .rt-title { color: var(--accent); }
+  .tag { font: 12px var(--mono); border: 1px solid var(--ink); padding: 0 8px; margin-left: 8px; }
+  .tag.estimated { border-style: dashed; color: var(--ink-muted); }
+  .tag.undetermined { border-color: var(--grid-major); color: var(--ink-muted); }
+  ol.segs { margin: 8px 0 0; padding-left: 24px; font-size: 15px; }
+  #legend { position: absolute; top: 16px; left: 56px; z-index: 500; background: var(--ground); border: 1px solid var(--ink); padding: 8px 16px; font-size: 12px; line-height: 1.8; max-width: 260px; }
+  #legend .sw { display: inline-block; width: 16px; height: 16px; vertical-align: -3px; margin-right: 8px; border: 1px solid var(--ink); text-align: center; font: 10px/14px var(--sans); }
+  #legend svg { vertical-align: middle; margin-right: 8px; }
+  .ad { border: 1px dashed var(--ink-muted); min-height: 96px; display: grid; place-items: center; font-size: 12px; color: var(--ink-muted); margin-top: auto; }
+  footer { border-top: 1px solid var(--ink); padding: 8px 16px; font-size: 12px; line-height: 1.8; background: var(--ground); }
+  footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 24px; }
+  .pm { display: grid; place-items: center; font: 700 11px/1 var(--sans); border: 1px solid var(--ink); }
+  .pm.sel { border-width: 2px; }
+  .leaflet-container { background: var(--paper); font-family: var(--sans); }
+  .leaflet-control-attribution { font-size: 11px; }
+  @media (max-width: 800px) {
+    main { grid-template-columns: 1fr; }
+    #map { min-height: 60vh; border-right: 0; border-bottom: 1px solid var(--ink); }
+    #legend { left: 16px; top: auto; bottom: 24px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>北海道電源マップ</h1>
+  <span class="poc">PoC。数値はすべてダミーで、実在の発電所の実績ではない。</span>
+</header>
+<main>
+  <div id="map"><div id="legend" aria-label="凡例"></div></div>
+  <aside>
+    <section id="plant"><h2>発電所</h2><p class="muted">地図の記号を選ぶと詳細を表示する。</p></section>
+    <section id="total"></section>
+    <section id="routes"></section>
+    <div class="ad" role="complementary" aria-label="広告枠">広告枠（PoCでは空）</div>
+  </aside>
+</main>
+<footer><ul id="sources"></ul></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+// 開発用に OSM 公式タイルを使う。本番は第三者タイルか自前配信に切り替える（設計書 §8 調査結果）。
+const TILE_URL = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
+const TILE_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>';
+
+const FUEL = {
+  coal: ["石炭", "炭"], lng: ["LNG", "ガ"], oil: ["石油", "油"], hydro: ["水力", "水"], wind: ["風力", "風"],
+  solar: ["太陽光", "陽"], geothermal: ["地熱", "熱"], biomass: ["バイオマス", "バ"], nuclear: ["原子力", "原"],
+};
+const CONF = { actual: "実データ", estimated: "推定", undetermined: "未確定" };
+const css = (t) => getComputedStyle(document.documentElement).getPropertyValue("--" + t).trim();
+const fmt = (n) => n.toLocaleString("ja-JP");
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+const state = { data: null, month: null, plant: null, route: null, otherOpen: false };
+let map, plantLayer, routeLayer;
+
+function fuelStyle(fuel) {
+  const g = state.data.color_ranking.groups.find((x) => x.fuels.includes(fuel));
+  const dark = g.token === "ink" || g.token === "ink-muted";
+  return { fill: css(g.token), text: dark ? css("ground") : css("ink"), group: g };
+}
+
+function sourceById(id) { return state.data.sources.find((s) => s.id === id); }
+
+function renderLegend() {
+  const cr = state.data.color_ranking;
+  const rows = cr.groups.map((g) => {
+    const names = g.fuels.map((f) => FUEL[f][0]).join("・");
+    const st = fuelStyle(g.fuels[0]);
+    const head = g.rank === "other" ? "その他" : `${g.rank}位`;
+    return `<div><span class="sw" style="background:${st.fill};color:${st.text}"></span>${head}：${esc(names)}</div>`;
+  }).join("");
+  const line = (dash, color, w, label) =>
+    `<div><svg width="32" height="8"><line x1="0" y1="4" x2="32" y2="4" stroke="${color}" stroke-width="${w}" ${dash ? 'stroke-dasharray="4 3"' : ""}/></svg>${label}</div>`;
+  document.getElementById("legend").innerHTML =
+    `<div class="label">電源種別（発電量順、<span class="mono">${cr.period.from}〜${cr.period.to}</span>）</div>${rows}` +
+    `<div class="label" style="margin-top:8px">調達ルート</div>` +
+    line(false, css("ink"), 2, "実データ") + line(true, css("ink-muted"), 2, "推定") + line(false, css("grid-major"), 1, "未確定");
+}
+
+function markerSize(mw) { return Math.round(Math.min(40, Math.max(16, 8 + Math.sqrt(mw) * 0.75))); }
+
+function renderPlants() {
+  plantLayer.clearLayers();
+  for (const p of state.data.power_plants) {
+    const st = fuelStyle(p.fuel_type);
+    const size = markerSize(p.capacity_mw);
+    const sel = state.plant === p.id;
+    const icon = L.divIcon({
+      className: "", iconSize: [size, size],
+      html: `<div class="pm${sel ? " sel" : ""}" style="width:${size}px;height:${size}px;background:${st.fill};color:${st.text}" title="${esc(p.name)}">${FUEL[p.fuel_type][1]}</div>`,
+    });
+    L.marker([p.location.lat, p.location.lon], { icon, keyboard: true, title: p.name, zIndexOffset: sel ? 1000 : 0 })
+      .on("click", () => selectPlant(p.id)).addTo(plantLayer);
+  }
+}
+
+function pointOf(ref) {
+  if (ref.startsWith("country:")) { const c = state.data.countries[ref.slice(8)]; return [c.lat, c.lon]; }
+  const port = state.data.ports.find((x) => x.id === ref);
+  if (port) return [port.location.lat, port.location.lon];
+  const p = state.data.power_plants.find((x) => x.id === ref);
+  return [p.location.lat, p.location.lon];
+}
+
+function nameOf(ref) {
+  if (ref.startsWith("country:")) return state.data.countries[ref.slice(8)].name;
+  return (state.data.ports.find((x) => x.id === ref) || state.data.power_plants.find((x) => x.id === ref)).name;
+}
+
+function renderRoutes() {
+  routeLayer.clearLayers();
+  for (const r of state.data.routes) {
+    for (const s of r.segments) {
+      const selected = state.route === r.id;
+      const style = selected ? { color: css("accent"), weight: 3, dashArray: s.confidence === "estimated" ? "6 4" : null }
+        : s.confidence === "actual" ? { color: css("ink"), weight: 2 }
+        : s.confidence === "estimated" ? { color: css("ink-muted"), weight: 2, dashArray: "6 4" }
+        : { color: css("grid-major"), weight: 1 };
+      L.polyline([pointOf(s.from), pointOf(s.to)], { ...style, opacity: state.plant && r.plant_id !== state.plant ? 0.35 : 1 })
+        .on("click", () => { state.plant = r.plant_id; state.route = r.id; renderAll(); })
+        .addTo(routeLayer);
+    }
+  }
+}
+
+function shareRecord(plantId, month) {
+  return state.data.generation_shares.find((r) => r.plant_id === plantId && r.month === month);
+}
+
+function renderPlantPanel() {
+  const el = document.getElementById("plant");
+  const p = state.data.power_plants.find((x) => x.id === state.plant);
+  if (!p) return;
+  const hasSeries = state.data.generation_shares.some((r) => r.plant_id === p.id);
+  const rec = shareRecord(p.id, state.month);
+  let gen;
+  if (!hasSeries) gen = `<p class="muted">設備容量のみ。発電所単位の月別実績は公開されていない。割合は下の道全体の統計を参照。</p>`;
+  else if (!rec) gen = `<p class="muted">未確定（この月のデータが欠落。補間しない）</p>`;
+  else gen = `<dl><dt>発電量</dt><dd class="mono">${fmt(rec.generation_mwh)} MWh</dd>` +
+    `<dt>電源別割合</dt><dd>${Object.entries(rec.shares).map(([f, v]) => `${FUEL[f][0]} <span class="mono">${(v * 100).toFixed(1)}%</span>`).join("、")}</dd></dl>` +
+    sourceLine(rec.source_id, rec.month);
+  el.innerHTML = `<h2>${esc(p.name)}</h2>
+    <dl><dt>事業者</dt><dd>${esc(p.operator)}</dd><dt>電源</dt><dd>${FUEL[p.fuel_type][0]}</dd>
+    <dt>出力</dt><dd class="mono">${fmt(p.capacity_mw)} MW</dd>
+    <dt>状態</dt><dd>${p.status === "suspended" ? "停止中（発電量0）" : "運転中"}</dd>
+    <dt>位置</dt><dd>${p.location.precision === "estimated" ? "推定位置" : "実位置"}</dd></dl>
+    <h3>${monthSelect()}の発電</h3>${gen}`;
+  el.querySelector("select").addEventListener("change", onMonth);
+}
+
+function monthSelect() {
+  return `<select aria-label="対象月">${state.data.months.map((m) =>
+    `<option${m === state.month ? " selected" : ""}>${m}</option>`).join("")}</select>`;
+}
+
+function onMonth(e) { state.month = e.target.value; renderAll(); }
+
+function sourceLine(id, period) {
+  const s = sourceById(id);
+  return `<p class="label">出典：${esc(s.title)}（${esc(s.publisher)}）・対象 <span class="mono">${esc(period || s.period)}</span>・取得 <span class="mono">${esc(s.retrieved_at)}</span></p>`;
+}
+
+function renderTotal() {
+  const el = document.getElementById("total");
+  const rec = shareRecord("hokkaido_total", state.month);
+  const groups = state.data.color_ranking.groups.map((g) => ({ g, v: g.fuels.reduce((a, f) => a + (rec.shares[f] || 0), 0) }));
+  const bar = groups.map(({ g, v }) => {
+    const st = fuelStyle(g.fuels[0]);
+    const label = g.rank === "other" ? "その他" : FUEL[g.fuels[0]][0];
+    const isOther = g.rank === "other";
+    return `<button type="button" style="flex:${v};background:${st.fill};color:${st.text}" title="${label} ${(v * 100).toFixed(1)}%"
+      ${isOther ? 'data-other="1"' : ""} class="${isOther && state.otherOpen ? "sel" : ""}" aria-label="${label} ${(v * 100).toFixed(1)}%">${v > 0.1 ? label : ""}</button>`;
+  }).join("");
+  const rows = groups.map(({ g, v }) => `<tr><td>${g.rank === "other" ? "その他" : FUEL[g.fuels[0]][0]}</td><td class="num">${(v * 100).toFixed(1)}%</td></tr>`).join("");
+  const other = groups.find((x) => x.g.rank === "other").g;
+  const breakdown = state.otherOpen ? `<h3>「その他」の内訳</h3><table>${other.fuels.map((f) =>
+    `<tr><td>${FUEL[f][0]}</td><td class="num">${fmt(Math.round((rec.shares[f] || 0) * rec.generation_mwh))} MWh</td></tr>`).join("")}</table>` : "";
+  el.innerHTML = `<h2>道全体の電源別割合</h2><p class="muted">${monthSelect()}・総発電量 <span class="mono">${fmt(rec.generation_mwh)}</span> MWh</p>
+    <div class="bar">${bar}</div><table>${rows}</table>${breakdown}${sourceLine(rec.source_id, rec.month)}`;
+  el.querySelector("select").addEventListener("change", onMonth);
+  el.querySelector("[data-other]").addEventListener("click", () => { state.otherOpen = !state.otherOpen; renderTotal(); });
+}
+
+function renderRoutePanel() {
+  const el = document.getElementById("routes");
+  const list = state.data.routes.filter((r) => r.plant_id === state.plant);
+  if (!state.plant) { el.innerHTML = ""; return; }
+  if (!list.length) { el.innerHTML = `<h2>調達ルート</h2><p class="muted">この発電所の調達ルートは対象外か、未登録。</p>`; return; }
+  el.innerHTML = `<h2>調達ルート</h2>` + list.map((r) => {
+    const country = r.segments[0].from.startsWith("country:") ? nameOf(r.segments[0].from) : null;
+    const cname = country ? (r.overall_confidence === "actual" ? country : `${country}の可能性`) : "";
+    const qty = r.overall_confidence === "undetermined" ? "数量非表示"
+      : r.estimated_tonnes != null ? `推定値 <span class="mono">${fmt(r.estimated_tonnes)}</span> t` : "数量は出典参照";
+    const segs = r.segments.map((s) => `<li>${esc(nameOf(s.from))} → ${esc(nameOf(s.to))}<span class="tag ${s.confidence}">${CONF[s.confidence]}</span><br>
+      <span class="label">${s.source_id ? "出典：" + esc(sourceById(s.source_id).title) : "根拠：" + esc(s.logic)}</span></li>`).join("");
+    return `<button type="button" class="route${state.route === r.id ? " sel" : ""}" data-route="${r.id}">
+      <span class="rt-title">${FUEL[r.commodity][0]}・${esc(cname)}</span><span class="tag ${r.overall_confidence}">${CONF[r.overall_confidence]}</span>
+      <div class="muted">${qty}</div>
+      ${r.estimation_formula ? `<div class="label">計算式：${esc(r.estimation_formula)}</div>` : ""}
+      ${state.route === r.id ? `<ol class="segs">${segs}</ol>` : ""}</button>`;
+  }).join("");
+  el.querySelectorAll("[data-route]").forEach((b) => b.addEventListener("click", () => {
+    state.route = state.route === b.dataset.route ? null : b.dataset.route; renderAll();
+  }));
+}
+
+function renderSources() {
+  document.getElementById("sources").innerHTML = state.data.sources.map((s) =>
+    `<li>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)}（${esc(s.publisher)}）・対象 <span class="mono">${esc(s.period)}</span>・取得 <span class="mono">${esc(s.retrieved_at)}</span></li>`).join("") +
+    `<li>地図：${TILE_ATTR}</li>`;
+}
+
+function selectPlant(id) { state.plant = id; state.route = null; renderAll(); }
+
+function renderAll() { renderPlants(); renderRoutes(); renderPlantPanel(); renderTotal(); renderRoutePanel(); }
+
+async function init() {
+  const res = await fetch("data/power-map.json");
+  state.data = await res.json();
+  state.month = state.data.months[state.data.months.length - 1];
+  map = L.map("map", { zoomControl: true }).setView([43.2, 142.5], 7);
+  L.tileLayer(TILE_URL, { attribution: TILE_ATTR, maxZoom: 18 }).addTo(map);
+  routeLayer = L.layerGroup().addTo(map);
+  plantLayer = L.layerGroup().addTo(map);
+  renderLegend(); renderSources(); renderAll();
+}
+
+init().catch((e) => {
+  document.getElementById("plant").innerHTML = `<h2>読み込みエラー</h2><p class="muted">data/power-map.json を読めない。<code>python -m http.server</code> などで site/ を配信して開く。</p>`;
+  console.error(e);
+});
+</script>
+</body>
+</html>

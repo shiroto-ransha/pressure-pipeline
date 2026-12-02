@@ -1,0 +1,83 @@
+[
+ {
+  "id": "port_tomakomai",
+  "name": "苫小牧港",
+  "location": {
+   "lat": 42.63,
+   "lon": 141.62
+  },
+  "imports": [
+   {
+    "commodity": "coal",
+    "country": "AU",
+    "period": "2025",
+    "tonnes": 3000000,
+    "source_id": "src_port"
+   },
+   {
+    "commodity": "coal",
+    "country": "ID",
+    "period": "2025",
+    "tonnes": 1000000,
+    "source_id": "src_port"
+   },
+   {
+    "commodity": "oil",
+    "country": "AE",
+    "period": "2025",
+    "tonnes": 400000,
+    "source_id": "src_port"
+   }
+  ]
+ },
+ {
+  "id": "port_ishikari",
+  "name": "石狩湾新港",
+  "location": {
+   "lat": 43.21,
+   "lon": 141.3
+  },
+  "imports": [
+   {
+    "commodity": "lng",
+    "country": "MY",
+    "period": "2025",
+    "tonnes": 500000,
+    "source_id": "src_port"
+   },
+   {
+    "commodity": "lng",
+    "country": "AU",
+    "period": "2025",
+    "tonnes": 300000,
+    "source_id": "src_port"
+   }
+  ]
+ },
+ {
+  "id": "port_muroran",
+  "name": "室蘭港",
+  "location": {
+   "lat": 42.34,
+   "lon": 140.95
+  },
+  "imports": [
+   {
+    "commodity": "biomass",
+    "country": "ID",
+    "period": "2025",
+    "tonnes": 200000,
+    "source_id": "src_port"
+   }
+  ]
+ },
+ {
+  "id": "port_hakodate",
+  "name": "函館港",
+  "location": {
+   "lat": 41.78,
+   "lon": 140.72
+  },
+  "imports": []
+ }
+]

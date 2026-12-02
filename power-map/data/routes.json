@@ -1,0 +1,107 @@
+[
+ {
+  "id": "rt_001",
+  "plant_id": "pp_tomatoatsuma",
+  "commodity": "coal",
+  "segments": [
+   {
+    "from": "country:AU",
+    "to": "port_tomakomai",
+    "confidence": "actual",
+    "source_id": "src_port"
+   },
+   {
+    "from": "port_tomakomai",
+    "to": "pp_tomatoatsuma",
+    "confidence": "estimated",
+    "logic": "港からの距離と輸入品目が一致"
+   }
+  ],
+  "estimated_tonnes": 2250000,
+  "estimation_formula": "港の国別比率(AU 0.75) × 推定使用量 3,000,000t（2025年）"
+ },
+ {
+  "id": "rt_002",
+  "plant_id": "pp_tomatoatsuma",
+  "commodity": "coal",
+  "segments": [
+   {
+    "from": "country:ID",
+    "to": "port_tomakomai",
+    "confidence": "actual",
+    "source_id": "src_port"
+   },
+   {
+    "from": "port_tomakomai",
+    "to": "pp_tomatoatsuma",
+    "confidence": "estimated",
+    "logic": "港からの距離と輸入品目が一致"
+   }
+  ],
+  "estimated_tonnes": 750000,
+  "estimation_formula": "港の国別比率(ID 0.25) × 推定使用量 3,000,000t（2025年）"
+ },
+ {
+  "id": "rt_003",
+  "plant_id": "pp_ishikari",
+  "commodity": "lng",
+  "segments": [
+   {
+    "from": "country:MY",
+    "to": "port_ishikari",
+    "confidence": "actual",
+    "source_id": "src_port"
+   },
+   {
+    "from": "port_ishikari",
+    "to": "pp_ishikari",
+    "confidence": "actual",
+    "source_id": "src_operator"
+   }
+  ],
+  "estimated_tonnes": null,
+  "estimation_formula": null
+ },
+ {
+  "id": "rt_004",
+  "plant_id": "pp_muroran_bio",
+  "commodity": "biomass",
+  "segments": [
+   {
+    "from": "country:ID",
+    "to": "port_muroran",
+    "confidence": "actual",
+    "source_id": "src_port"
+   },
+   {
+    "from": "port_muroran",
+    "to": "pp_muroran_bio",
+    "confidence": "estimated",
+    "logic": "港からの距離と輸入品目が一致"
+   }
+  ],
+  "estimated_tonnes": 200000,
+  "estimation_formula": "港の国別比率(ID 1.00) × 推定使用量 200,000t（2025年）"
+ },
+ {
+  "id": "rt_005",
+  "plant_id": "pp_shiriuchi",
+  "commodity": "oil",
+  "segments": [
+   {
+    "from": "country:AE",
+    "to": "port_hakodate",
+    "confidence": "undetermined",
+    "logic": "函館港の品目別輸入が確認できない"
+   },
+   {
+    "from": "port_hakodate",
+    "to": "pp_shiriuchi",
+    "confidence": "estimated",
+    "logic": "最寄り港"
+   }
+  ],
+  "estimated_tonnes": null,
+  "estimation_formula": null
+ }
+]
