@@ -57,7 +57,8 @@
      }
     ],
     "review_required": true,
-    "generated_by": "gemini:gemini-3.8-flash"
+    "generated_by": "gemini:gemini-3.8-flash",
+    "auto_checked": true
    },
    {
     "kind": "芸能・ゴシップ",
@@ -112,7 +113,8 @@
      }
     ],
     "review_required": true,
-    "generated_by": "gemini:gemini-3.8-flash"
+    "generated_by": "gemini:gemini-3.8-flash",
+    "auto_checked": true
    },
    {
     "kind": "芸能・ゴシップ",
@@ -165,7 +167,8 @@
      }
     ],
     "review_required": true,
-    "generated_by": "gemini:gemini-3.8-flash"
+    "generated_by": "gemini:gemini-3.8-flash",
+    "auto_checked": true
    },
    {
     "kind": "事件",
@@ -217,7 +220,8 @@
      }
     ],
     "review_required": true,
-    "generated_by": "gemini:gemini-3.7-flash"
+    "generated_by": "gemini:gemini-3.7-flash",
+    "auto_checked": true
    },
    {
     "kind": "事件",
@@ -269,7 +273,8 @@
      }
     ],
     "review_required": true,
-    "generated_by": "gemini:gemini-3.7-flash"
+    "generated_by": "gemini:gemini-3.7-flash",
+    "auto_checked": true
    }
   ]
  },
