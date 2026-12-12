@@ -1,696 +1,750 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "The GDELT Project (https://www.gdeltproject.org/)",
  "kinds": {
   "芸能・ゴシップ": [
    {
-    "title": "58歳の飯島直子　「私も素晴らしい功績あるんですよ」ぶっちゃけ　番組ゲストの実力派俳優「あたいも」 - スポニチ Sponichi Annex 芸能",
-    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/11/kiji/20261211s00041000300000c.html",
+    "title": "浜田雅功の\"笑いの知恵\"をドラマに反映　16年ぶり俳優業、磯山Pが語る「台本にないアイディア」 - スポニチ Sponichi Annex 芸能",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/12/kiji/20261028s00041000294000c.html",
     "domain": "sponichi.co.jp",
-    "tone": 6.31970260223048,
-    "date": "20261211130000",
+    "tone": -0.581395348837209,
+    "date": "20261212001500",
     "lang": "jpn",
     "themes": []
    },
    {
-    "title": "中尾ミエ　かつて\"パシリ\"にしていた後の紅白歌手＆人気俳優「ちょっとたばこ買ってきてって」 - スポニチ Sponichi Annex 芸能",
-    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/11/kiji/20261211s00041000267000c.html",
-    "domain": "sponichi.co.jp",
-    "tone": 0.0,
-    "date": "20261211094500",
-    "lang": "jpn",
-    "themes": []
-   },
-   {
-    "title": "イモ欽トリオ・長江健次　「学校行って自慢だった」かつて人気歌番組でかなえた夢とは　超人気アイドルと（スポニチ）",
-    "url": "https://mainichi.jp/articles/20261211/spp/sp0/006/231000c",
-    "domain": "mainichi.jp",
-    "tone": 3.09446254071661,
-    "date": "20261211064500",
+    "title": "永野芽郁と熱愛報道あった田中圭＆坂口健太郎\"その後\"の明暗…同じ事務所でドラマ主演も結果は｜日刊ゲンダイDIGITAL",
+    "url": "https://www.nikkan-gendai.com/articles/view/geino/396782",
+    "domain": "nikkan-gendai.com",
+    "tone": -0.506329113924051,
+    "date": "20261212064500",
     "lang": "jpn",
     "themes": [
-     "TAX_FNCACT_ACTOR"
-    ]
-   },
-   {
-    "title": "SixTONES松村北斗、思い描く\"理想のおじいちゃん像\"　俳優としての変化…グループとしての意気込みも：紀伊民報AGARA｜和歌山県のニュースサイト",
-    "url": "https://www.agara.co.jp/article/725020",
-    "domain": "agara.co.jp",
-    "tone": 1.06382978723404,
-    "date": "20261210234500",
-    "lang": "jpn",
-    "themes": [
-     "TAX_FNCACT_ACTOR"
-    ]
-   },
-   {
-    "title": "トヨタグループ、俳優・山口智子さん監修の新作映像公開　北極圏の歌",
-    "url": "https://www.nikkei.com/article/DGXZQOFD111BE0R11C26A2000000/",
-    "domain": "nikkei.com",
-    "tone": 0.737100737100737,
-    "date": "20261211103000",
-    "lang": "jpn",
-    "themes": [
-     "TAX_FNCACT_ACTOR"
-    ]
-   },
-   {
-    "title": "王林\"人間パワースポット\"と思う超有名お笑い芸人明かす　近づくだけでパワーもらえる「一番強い」 - スポニチ Sponichi Annex 芸能",
-    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/11/kiji/20261211s00041000048000c.html",
-    "domain": "sponichi.co.jp",
-    "tone": 5.47550432276657,
-    "date": "20261211014500",
-    "lang": "jpn",
-    "themes": []
-   },
-   {
-    "title": "45歳歌舞伎俳優、廃業を発表　「一身上の都合により」年内をもって　今後は未定「心の健康を取り戻し…」 - スポニチ Sponichi Annex 芸能",
-    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/11/kiji/20261211s00041000203000c.html",
-    "domain": "sponichi.co.jp",
-    "tone": 4.54545454545454,
-    "date": "20261211094500",
-    "lang": "jpn",
-    "themes": []
-   },
-   {
-    "title": "『ハニートラップ』お見送り芸人しんいち、\"元カノ\"内田理央を忘れられず「デートもいっぱいしたし、LINEも楽しかった」",
-    "url": "https://www.the-miyanichi.co.jp/oricon/1335512.html",
-    "domain": "the-miyanichi.co.jp",
-    "tone": 4.31818181818182,
-    "date": "20261211131500",
-    "lang": "jpn",
-    "themes": [
-     "TAX_FNCACT_ACTOR",
-     "TAX_FNCACT_ENTERTAINER"
-    ]
-   },
-   {
-    "title": "ネット大荒れｗ【アナログナース】何者！？女優の演技が凄すぎて「嘘泣きすんなぁ！」「腹立つ」「本当にムカつく」「いい女優だ」「演技力やばい」黒ナース女優が半端ない/芸能/デイリースポーツ online",
-    "url": "https://www.daily.co.jp/gossip/2026/12/11/0021127936.shtml",
-    "domain": "daily.co.jp",
-    "tone": -4.22960725075529,
-    "date": "20261211143000",
-    "lang": "jpn",
-    "themes": []
-   },
-   {
-    "title": "熊田曜子「ムッカついてる」都市伝説流した芸人にブチギレ！\"ビンゴ大会の景品説\"に「酷すぎる！」 - スポニチ Sponichi Annex 芸能",
-    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/11/kiji/20261211s00041000142000c.html",
-    "domain": "sponichi.co.jp",
-    "tone": 4.06976744186047,
-    "date": "20261211060000",
-    "lang": "jpn",
-    "themes": []
-   },
-   {
-    "title": "お見送り芸人しんいち「ガチで狙ってる」芸能人を実名告白！「2人でご飯は？」熊田曜子を仲介し猛アタック - スポニチ Sponichi Annex 芸能",
-    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/11/kiji/20261211s00041000167000c.html",
-    "domain": "sponichi.co.jp",
-    "tone": 3.09597523219814,
-    "date": "20261211060000",
-    "lang": "jpn",
-    "themes": []
-   },
-   {
-    "title": "「がん再々再発」公表の朝ドラ「チョッちゃん」ヒロイン女優　４０回目の抗がん剤治療　「あと１年」継続も前向きに/芸能/デイリースポーツ online",
-    "url": "https://www.daily.co.jp/gossip/2026/12/11/0021126126.shtml",
-    "domain": "daily.co.jp",
-    "tone": -2.64423076923077,
-    "date": "20261211051500",
-    "lang": "jpn",
-    "themes": []
-   },
-   {
-    "title": "レミオロメン、当選を誤配信　謝罪　「Mステ」観覧を全会員に「誠に申し訳ございません」　会員混乱 - スポニチ Sponichi Annex 芸能",
-    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/11/kiji/20261211s00041000065000c.html",
-    "domain": "sponichi.co.jp",
-    "tone": -2.28136882129278,
-    "date": "20261211014500",
-    "lang": "jpn",
-    "themes": []
-   },
-   {
-    "title": "大物俳優の息子を撮影現場で泣かせた！？小沢仁志「お前のせいで俺が監督に怒られたの知ってるか？！」　 - スポニチ Sponichi Annex 芸能",
-    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/11/kiji/20261211s00041000095000c.html",
-    "domain": "sponichi.co.jp",
-    "tone": -2.23880597014925,
-    "date": "20261211014500",
-    "lang": "jpn",
-    "themes": []
-   },
-   {
-    "title": "黒柳徹子がイモ欽トリオに\"謝罪\"「ベストテン」での驚きの質問とは　長江健次「答えようがなかった」苦笑 - スポニチ Sponichi Annex 芸能",
-    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/11/kiji/20261211s00041000177000c.html",
-    "domain": "sponichi.co.jp",
-    "tone": 1.92926045016077,
-    "date": "20261211060000",
-    "lang": "jpn",
-    "themes": []
-   },
-   {
-    "title": "松竹発のガールズグループ・Ｍｉｌｋｙ　Ｆｌｏｗｅｒは「三色団子ユニット」目標は「切り抜きされたい」/芸能/デイリースポーツ online",
-    "url": "https://www.daily.co.jp/gossip/2026/12/10/0021124544.shtml",
-    "domain": "daily.co.jp",
-    "tone": 0.97323600973236,
-    "date": "20261210150000",
-    "lang": "jpn",
-    "themes": []
-   },
-   {
-    "title": "唐沢寿明＆石田ゆり子、約30年ぶりドラマ共演で夫婦役　『台風の目』新キャスト解禁｜秋田魁新報電子版",
-    "url": "https://www.sakigake.jp/news/article/20261211OR0017/",
-    "domain": "sakigake.jp",
-    "tone": 0.847457627118644,
-    "date": "20261210210000",
-    "lang": "jpn",
-    "themes": [
+     "TAX_DISEASE_DEPRESSION",
      "TAX_FNCACT_ACTOR",
      "TAX_FNCACT_ACTRESS"
     ]
    },
    {
-    "title": "ええっ誰？！「昼間の地上波に？」「久々見た」ぽかぽか生出演の女優にＳＮＳ騒然「ヒヤヒヤする！」「ラッパーか」「カッケェ」「顔小さ！」/芸能/デイリースポーツ online",
-    "url": "https://www.daily.co.jp/gossip/2026/12/11/0021125903.shtml",
-    "domain": "daily.co.jp",
-    "tone": 0.352112676056338,
-    "date": "20261211051500",
-    "lang": "jpn",
-    "themes": []
-   },
-   {
-    "title": "小児がんの子ども応援　シャンソン歌手ら12日に支援コンサート",
-    "url": "https://mainichi.jp/articles/20261211/k00/00m/040/100000c",
-    "domain": "mainichi.jp",
-    "tone": -0.278551532033426,
-    "date": "20261211053000",
-    "lang": "jpn",
-    "themes": [
-     "TAX_FNCACT_ACTOR",
-     "TAX_FNCACT_SINGER"
-    ]
-   },
-   {
-    "title": "【紅白】関連番組を発表　『Venue101 紅白SPECIAL』『あさイチ』プレミアムトーク「堺雅人」…【一覧】｜ORICON NEWS｜Web東奥",
-    "url": "https://www.toonippo.co.jp/articles/-/2422288",
-    "domain": "toonippo.co.jp",
-    "tone": -0.158478605388273,
-    "date": "20261211031500",
-    "lang": "jpn",
-    "themes": [
-     "TAX_FNCACT_ACTOR",
-     "TAX_FNCACT_SINGER"
-    ]
-   },
-   {
-    "title": "かとうれいこ　野田義治さんに感謝「はちゃめちゃですがいつもタレントを守ってくれた」社葬に600人参列 - スポニチ Sponichi Annex 芸能",
-    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/11/kiji/20261210s000413H4435000c.html",
+    "title": "宮川花子さん死去　芸人仲間から悲しみの声　西川きよし、トミーズ、ハイヒールモモコ、サンド、矢部浩之 - スポニチ Sponichi Annex 芸能",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/12/kiji/20261212s000413H4171000c.html",
     "domain": "sponichi.co.jp",
-    "tone": -0.135869565217391,
-    "date": "20261210214500",
+    "tone": 2.92766934557979,
+    "date": "20261212081500",
+    "lang": "jpn",
+    "themes": [
+     "TAX_FNCACT_ENTERTAINER"
+    ]
+   },
+   {
+    "title": "安田美沙子　「幸せタイムをありがとうっっ」人気女優とのプラベS公開「パワ一もらったよ」 - スポニチ Sponichi Annex 芸能",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/12/kiji/20261212s00041000075000c.html",
+    "domain": "sponichi.co.jp",
+    "tone": 5.78778135048232,
+    "date": "20261212001500",
     "lang": "jpn",
     "themes": []
    },
    {
-    "title": "滝川クリステル唯一のレギュラー番組「出演取り止め」か　過失事故に大きなショック",
-    "url": "https://news.livedoor.com/article/detail/33033137/",
-    "domain": "news.livedoor.com",
-    "tone": -4.18326693227092,
-    "date": "20261210213000",
+    "title": "モー娘。小田さくら、14年のアイドル人生に幕　在籍期間は歴代2位「今も夢の中にいます」 - スポニチ Sponichi Annex 芸能",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/11/kiji/20261211s00041000336000c.html",
+    "domain": "sponichi.co.jp",
+    "tone": 3.19829424307036,
+    "date": "20261211163000",
     "lang": "jpn",
-    "themes": [
-     "TAX_FNCACT_ACTOR",
-     "WB_695_POVERTY"
-    ]
+    "themes": []
    },
    {
-    "title": "ぱーてぃーちゃん信子　芸人以外になりたかった職業は？ぶっちゃけ回答に共演者大笑い「かっこよ」（スポニチ）",
-    "url": "https://mainichi.jp/articles/20261211/spp/sp0/006/226000c",
-    "domain": "mainichi.jp",
-    "tone": 4.08921933085502,
-    "date": "20261211064500",
-    "lang": "jpn",
-    "themes": [
-     "TAX_FNCACT_ENTERTAINER"
-    ]
-   },
-   {
-    "title": "広末涼子、トレンチコートさらり着こなし...変わらぬ透明感の衝撃　「永遠のアイドル」「ショートがやっぱり一番」",
-    "url": "https://www.j-cast.com/2026/12/11519614.html",
-    "domain": "j-cast.com",
-    "tone": 3.7037037037037,
-    "date": "20261211013000",
-    "lang": "jpn",
-    "themes": [
-     "TAX_FNCACT_ACTOR"
-    ]
-   },
-   {
-    "title": "やす子の子ども食堂に\"助っ人\"登場　後輩芸人が「調理で手伝ってくれました!!」｜ORICON NEWS｜Web東奥",
-    "url": "https://www.toonippo.co.jp/articles/-/2422363",
-    "domain": "toonippo.co.jp",
-    "tone": 3.15186246418338,
-    "date": "20261211041500",
-    "lang": "jpn",
-    "themes": [
-     "TAX_FNCACT_ENTERTAINER"
-    ]
-   },
-   {
-    "title": "松下洸平、金曜ドラマ『最愛』で共演の子役・柊木陽太と\"5年ぶり\"再会「大きくなったね～」「胸熱です」　『LOST10』オフ2ショットにファン歓喜｜ORICON NEWS｜Web東奥",
-    "url": "https://www.toonippo.co.jp/articles/-/2422724",
-    "domain": "toonippo.co.jp",
-    "tone": 2.79503105590062,
-    "date": "20261211101500",
-    "lang": "jpn",
-    "themes": [
-     "TAX_FNCACT_ACTOR",
-     "TAX_FNCACT_CRIMINAL"
-    ]
-   },
-   {
-    "title": "相田翔子　鈴木早智子とは普段から会う仲「Ｗｉｎｋの話もします」「いつか恩返しできたらって、２人の心に」　デビュー３０周年、２７年２月にファンミ開催/芸能/デイリースポーツ online",
-    "url": "https://www.daily.co.jp/gossip/2026/12/11/0021126794.shtml",
+    "title": "賞味期限切れ食材で「死にかけた」高嶋ちさ子「７２時間の経過観察」夫に激怒「代わりに番組に出れんの？」/芸能/デイリースポーツ online",
+    "url": "https://www.daily.co.jp/gossip/2026/12/12/0021130400.shtml",
     "domain": "daily.co.jp",
-    "tone": 2.57898130238556,
-    "date": "20261211094500",
+    "tone": -2.21674876847291,
+    "date": "20261212100000",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "宮川花子さん死去　最期１週間に後輩芸人が続々お見舞い「薄目開けて、手を握って」「行っといて良かった…」　ハイヒールモモコ、トミーズ健、なるみ/芸能/デイリースポーツ online",
+    "url": "https://www.daily.co.jp/gossip/2026/12/12/0021129413.shtml",
+    "domain": "daily.co.jp",
+    "tone": 2.0066889632107,
+    "date": "20261212050000",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "凛々しさの裏には\"愛されポンコツ\"――Baby'z Breath・天彩レイ　アイドルという天職とその先の夢  - スポニチ Sponichi Annex 芸能",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/12/kiji/20261212b000413L1003000c.html",
+    "domain": "sponichi.co.jp",
+    "tone": 1.93348801237432,
+    "date": "20261212113000",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "がん闘病の恋さん　入浴後に「数秒倒れてました」　痛々しい報告に心配の声続々　先輩芸人も「大丈夫か」 - スポニチ Sponichi Annex 芸能",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/12/kiji/20261212s00041000194000c.html",
+    "domain": "sponichi.co.jp",
+    "tone": -1.64835164835165,
+    "date": "20261212081500",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "古田新太　舞台からドラマへ　きっかけは大人気俳優の助言「そんなに呼ばれてるんやったら1回、出たら？」（スポニチ）",
+    "url": "https://mainichi.jp/articles/20261212/spp/sp0/006/294000c",
+    "domain": "mainichi.jp",
+    "tone": 1.5695067264574,
+    "date": "20261212120000",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "若槻千夏「私を睨みながら…」出禁にした人気芸人の挑発行動暴露「この人ちょっとダメかも」「思い出話もしたくない」/芸能/デイリースポーツ online",
+    "url": "https://www.daily.co.jp/gossip/2026/12/12/0021129229.shtml",
+    "domain": "daily.co.jp",
+    "tone": -1.37931034482759,
+    "date": "20261212050000",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "庄司智春　番組収録中に相方・品川とのガチげんか「グッて首つかまれて…」と小声で発したまさかのひと言　岡村隆史「庄司にだけブチギレ」/芸能/デイリースポーツ online",
+    "url": "https://www.daily.co.jp/gossip/2026/12/12/0021129426.shtml",
+    "domain": "daily.co.jp",
+    "tone": 0.415800415800415,
+    "date": "20261212050000",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "《\"ハイレグ\"ブーム到来》王林、元局アナも…長谷川京子は\"裸カーディガン\"が反響【年間\"度肝を抜いた\"芸能人ファッション後編】",
+    "url": "https://news.livedoor.com/article/detail/33041602/",
+    "domain": "news.livedoor.com",
+    "tone": 0.198412698412698,
+    "date": "20261211233000",
     "lang": "jpn",
     "themes": [
+     "TAX_FNCACT_ACTRESS",
      "TAX_FNCACT_SINGER"
     ]
    },
    {
-    "title": "織田信成、\"明智光秀\"子孫の芸能人とイベントで時を超えた出会い 和解をアピール「僕は気にしてないので…」",
-    "url": "https://www.chibanippo.co.jp/life/oricon/1704887",
-    "domain": "chibanippo.co.jp",
-    "tone": 2.48618784530387,
-    "date": "20261211004500",
+    "title": "ロケ中ガチ喧嘩の不仲芸人…バスでも取っ組み合い　今度は相方が猛反論「俺を舐めるなという話なんです」/芸能/デイリースポーツ online",
+    "url": "https://www.daily.co.jp/gossip/2026/12/12/0021130601.shtml",
+    "domain": "daily.co.jp",
+    "tone": -0.133868808567604,
+    "date": "20261212143000",
     "lang": "jpn",
-    "themes": [
-     "TAX_FNCACT_ACTOR"
-    ]
+    "themes": []
    },
    {
-    "title": "田中圭、金髪姿で3年ぶりドラマ主演「喜んで参加させていただきました」テレ東で来年1月スタート『ゆげたつらん』　豊田裕大とW主演：紀伊民報AGARA｜和歌山県のニュースサイト",
-    "url": "https://www.agara.co.jp/article/725017",
-    "domain": "agara.co.jp",
-    "tone": 2.16216216216216,
-    "date": "20261210234500",
-    "lang": "jpn",
-    "themes": [
-     "TAX_FNCACT_ACTOR"
-    ]
-   },
-   {
-    "title": "【あすから】仮面に隠された王子の運命とは…　ユ・スンホ主演の韓国ドラマ『仮面の王 イ・ソン』放送スタート＜キャスト・あらすじ＞｜ORICON NEWS｜Web東奥",
-    "url": "https://www.toonippo.co.jp/articles/-/2422618",
+    "title": "「誰!?」平愛梨、42歳の誕生日に14歳下の俳優妹・祐奈からの\"サプライズ\"を公開「こんな妹欲しかった」「素敵な姉妹すぎて憧れます」｜ORICON NEWS｜Web東奥",
+    "url": "https://www.toonippo.co.jp/articles/-/2423252",
     "domain": "toonippo.co.jp",
-    "tone": 1.42566191446029,
-    "date": "20261211083000",
-    "lang": "jpn",
-    "themes": [
-     "POVERTY",
-     "TAX_FNCACT_ACTOR",
-     "WB_1014_CRIMINAL_JUSTICE",
-     "WB_695_POVERTY"
-    ]
-   },
-   {
-    "title": "『ラスト・サイレン』主演の杉野遥亮ら　横浜市消防局の採用予定者説明会にサプライズ登場「ドラマを通して皆さんの仕事の魅力を伝えていければ」｜山形新聞",
-    "url": "https://www.yamagata-np.jp/oricon/print.php?id=2499139",
-    "domain": "yamagata-np.jp",
-    "tone": 1.34158926728586,
-    "date": "20261211104500",
+    "tone": 5.34591194968553,
+    "date": "20261212104500",
     "lang": "jpn",
     "themes": [
      "TAX_FNCACT_ACTOR"
     ]
    },
    {
-    "title": "『救命病棟24時』出演俳優、自身の\"キス\"事情を告白　味でウイルスを検知？まさかのトークに共演者も思わずツッコミ「ちょっといやらしい話に」：紀伊民報AGARA｜和歌山県のニュースサイト",
-    "url": "https://www.agara.co.jp/article/725021",
-    "domain": "agara.co.jp",
-    "tone": 1.24378109452736,
-    "date": "20261210234500",
+    "title": "宮川花子さん死去、先輩芸人が追悼の言葉寄せる　西川きよし、桂文枝、ザ・ぼんち｜オリコンニュース｜北國新聞",
+    "url": "https://www.hokkoku.co.jp/articles/-/2319496",
+    "domain": "hokkoku.co.jp",
+    "tone": 3.33333333333333,
+    "date": "20261212094500",
     "lang": "jpn",
     "themes": [
-     "TAX_DISEASE_DEPRESSION",
-     "TAX_FNCACT_ACTOR"
+     "TAX_FNCACT_ENTERTAINER"
     ]
    },
    {
-    "title": "テレ東、新ドラマを発表　田中圭＆豊田裕大W主演　来年1月スタート『ゆげたつらん』【コメント全文】",
-    "url": "https://373news.com/news/national/oricon/detail/2498822/",
+    "title": "超特急・草川拓弥、M!LK・吉田仁人の兄役　ドラマ『溺愛』\"真のラスボス\"的存在に | ORICON NEWS | 国内海外のニュース",
+    "url": "https://373news.com/news/national/oricon/detail/2499087/",
     "domain": "373news.com",
-    "tone": 1.12847222222222,
-    "date": "20261210230000",
+    "tone": 2.8673835125448,
+    "date": "20261211153000",
     "lang": "jpn",
     "themes": [
      "TAX_FNCACT_ACTOR"
     ]
    },
    {
-    "title": "二宮和也MC『クイズ＄ミリオネア』いとうあさこが挑戦者に　16年ぶりのリベンジ「身が引き締まりました」【コメントあり】",
-    "url": "https://373news.com/news/national/oricon/detail/2499102/",
+    "title": "霜降り明星・せいや「令和の西遊記」　菅田将暉＆なにわ男子・大橋和也との豪華3ショット公開「the芸能人すぎます！」",
+    "url": "http://373news.com/news/national/oricon/detail/2498956/",
     "domain": "373news.com",
-    "tone": 0.959692898272553,
-    "date": "20261211103000",
+    "tone": 2.56410256410256,
+    "date": "20261212033000",
+    "lang": "jpn",
+    "themes": [
+     "TAX_FNCACT_ACTOR"
+    ]
+   },
+   {
+    "title": "日本最大級の大学生ミスコン『MISS CIRCLE CONTEST 2026』グランプリは陣ノ内柚来さん",
+    "url": "https://www.the-miyanichi.co.jp/oricon/1336514.html",
+    "domain": "the-miyanichi.co.jp",
+    "tone": 2.37467018469657,
+    "date": "20261212101500",
     "lang": "jpn",
     "themes": [
      "TAX_FNCACT_ACTOR",
-     "TAX_FNCACT_ENTERTAINER",
+     "TAX_FNCACT_ACTRESS",
      "TAX_FNCACT_SINGER"
     ]
    },
    {
-    "title": "横浜流星「LOST10」最終考察ヒートアップで注目度上昇！ 20代俳優2人の\"個性\"とブレークの行方｜日刊ゲンダイDIGITAL",
-    "url": "https://www.nikkan-gendai.com/articles/view/geino/396754",
+    "title": "浜田雅功＆飯島直子、木村拓哉＆石田ゆり子と話し合い…名作ドラマ\"貴重\"裏話を語る",
+    "url": "https://www.the-miyanichi.co.jp/oricon/1335881.html",
+    "domain": "the-miyanichi.co.jp",
+    "tone": 2.31578947368421,
+    "date": "20261211234500",
+    "lang": "jpn",
+    "themes": [
+     "TAX_FNCACT_ACTOR"
+    ]
+   },
+   {
+    "title": "紀子さま、佳子さま、悠仁さま　首里城再建祝う琉球芸能を鑑賞：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVDD3692VDDUQIP01HM.html",
+    "domain": "asahi.com",
+    "tone": 2.08333333333333,
+    "date": "20261212113000",
+    "lang": "jpn",
+    "themes": [
+     "TAX_FNCACT_ACTOR"
+    ]
+   },
+   {
+    "title": "飯島直子、\"体当たり\"だった若手時代のキスシーンの思い出明かす　共演俳優も「僕は衝撃だったんだから」｜オリコンニュース｜北國新聞",
+    "url": "https://www.hokkoku.co.jp/articles/-/2319238",
+    "domain": "hokkoku.co.jp",
+    "tone": 1.75953079178886,
+    "date": "20261212003000",
+    "lang": "jpn",
+    "themes": [
+     "TAX_FNCACT_ACTOR"
+    ]
+   },
+   {
+    "title": "新川優愛、体調不良の原因を公表　激痛を伴う症状に…SNSからも心配の声「うわぁ何と」「大変な時に報告ありがとう」　ラジオ番組の出演見合わせを発表",
+    "url": "https://373news.com/news/national/oricon/detail/2499230/",
+    "domain": "373news.com",
+    "tone": -1.06761565836299,
+    "date": "20261211231500",
+    "lang": "jpn",
+    "themes": [
+     "TAX_FNCACT_ACTOR"
+    ]
+   },
+   {
+    "title": "SixTONES、日テレ系ドラマ6クール連続出演　1月期は髙地優吾が『カフネ』でキーパーソンに【コメント全文】",
+    "url": "https://www.the-miyanichi.co.jp/oricon/1335800.html",
+    "domain": "the-miyanichi.co.jp",
+    "tone": 1.01449275362319,
+    "date": "20261211220000",
+    "lang": "jpn",
+    "themes": [
+     "TAX_FNCACT_ACTOR"
+    ]
+   },
+   {
+    "title": "バナナマン日村とサンド伊達 番組終了の噂と行く手を阻む「50の壁」｜日刊ゲンダイDIGITAL",
+    "url": "https://www.nikkan-gendai.com/articles/view/geino/396609",
     "domain": "nikkan-gendai.com",
-    "tone": 0.934579439252337,
-    "date": "20261211034500",
-    "lang": "jpn",
-    "themes": [
-     "TAX_FNCACT_ACTOR",
-     "TAX_FNCACT_CRIMINAL"
-    ]
-   },
-   {
-    "title": "【きょうから】ソン・ヘギョ×コン・ユ『タンタラの詩』、Netflixで配信スタート　芸能界＜タンタラ＞での成功を夢見て突き進む",
-    "url": "https://373news.com/news/national/oricon/detail/2498743/",
-    "domain": "373news.com",
-    "tone": 0.90909090909091,
-    "date": "20261210194500",
-    "lang": "jpn",
-    "themes": [
-     "POVERTY",
-     "TAX_FNCACT_ACTOR"
-    ]
-   },
-   {
-    "title": "山田裕貴、マーベル作品から学んだ俳優としての覚悟「大いなる力には大いなる責任が伴う」：紀伊民報AGARA｜和歌山県のニュースサイト",
-    "url": "https://www.agara.co.jp/article/725238",
-    "domain": "agara.co.jp",
-    "tone": 0.849858356940509,
-    "date": "20261211044500",
+    "tone": 1.0,
+    "date": "20261212064500",
     "lang": "jpn",
     "themes": [
      "TAX_FNCACT_ACTOR"
     ]
    },
    {
-    "title": "井ノ原快彦\"白髪ビジュ\"ドラマ、レギュラーキャスト発表　テレ東『地検のS』【コメント全文】 | ORICON NEWS | 国内海外のニュース",
-    "url": "https://373news.com/news/national/oricon/detail/2498938/",
-    "domain": "373news.com",
-    "tone": -0.77958894401134,
-    "date": "20261211110000",
+    "title": "ゲストに波瑠が出演！さらに番組は40分拡大！『山田涼介のオールナイトニッポンPremium』",
+    "url": "https://news.1242.com/article/557515",
+    "domain": "news.1242.com",
+    "tone": 0.688073394495413,
+    "date": "20261211164500",
     "lang": "jpn",
     "themes": [
-     "TAX_FNCACT_ACTOR",
-     "TAX_FNCACT_CRIMINAL",
-     "TRIAL",
-     "WB_1014_CRIMINAL_JUSTICE"
+     "TAX_FNCACT_ACTOR"
     ]
    },
    {
-    "title": "中島美嘉、畑芽育主演ドラマのOPテーマに決定　自身も同作で8年ぶりの連ドラ出演",
-    "url": "https://373news.com/news/national/oricon/detail/2498904/",
+    "title": "宮川花子さん死去、後輩芸人らが感謝「いろんなこと教えてくれはった」　トミーズ、ハイヒール・モモコ",
+    "url": "https://373news.com/news/national/oricon/detail/2499249/",
     "domain": "373news.com",
-    "tone": 0.732064421669107,
-    "date": "20261210220000",
+    "tone": 0.678733031674209,
+    "date": "20261212030000",
     "lang": "jpn",
     "themes": [
-     "TAX_FNCACT_ACTOR",
-     "TAX_FNCACT_CRIMINAL"
+     "TAX_FNCACT_ENTERTAINER"
     ]
    },
    {
-    "title": "加藤シゲアキ、体調不良で活動休止「治療に専念」数日前から体調崩す",
-    "url": "https://373news.com/news/national/oricon/detail/2499147/",
+    "title": "山田孝之メインパートナーの俳優オーディション　『THE OPEN CALL』メインキャスト決定でエール「最後まで磨き続けて」",
+    "url": "https://373news.com/news/national/oricon/detail/2499300/",
     "domain": "373news.com",
-    "tone": 0.4739336492891,
-    "date": "20261211110000",
+    "tone": 0.628930817610063,
+    "date": "20261212114500",
     "lang": "jpn",
     "themes": [
+     "TAX_FNCACT_ACTOR"
+    ]
+   },
+   {
+    "title": "えっ、原辰徳氏って神奈川出身じゃないの！救急搬送された「スクール☆ウォーズ」俳優が「ふるさと会」で2ショ",
+    "url": "https://news.livedoor.com/article/detail/33033930/",
+    "domain": "news.livedoor.com",
+    "tone": -0.573888091822095,
+    "date": "20261211150000",
+    "lang": "jpn",
+    "themes": [
+     "TAX_FNCACT_ACTOR"
+    ]
+   },
+   {
+    "title": "観月ありさ　黒シースルーオフショルドレス姿でパーティーへ！大人気俳優との2Sにネット反響「美男美女」（スポニチ）",
+    "url": "https://mainichi.jp/articles/20261212/spp/sp0/006/110000c",
+    "domain": "mainichi.jp",
+    "tone": 8.30564784053156,
+    "date": "20261212000000",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "ハイヒール・リンゴ「パンチくんロスで…」人気サルの突然の死にショック「ほんま涙出る」 - スポニチ Sponichi Annex 芸能",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/12/kiji/20261212s00041000205000c.html",
+    "domain": "sponichi.co.jp",
+    "tone": -7.87878787878788,
+    "date": "20261212081500",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "宮川花子さんが死去　2019年から闘病を続けた「多発性骨髄腫」とは - スポニチ Sponichi Annex 芸能",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/12/kiji/20261212s00041000023000c.html",
+    "domain": "sponichi.co.jp",
+    "tone": -6.15384615384615,
+    "date": "20261212043000",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "７７歳・矢沢永吉が日本武道館６Ｄａｙｓ完走　自身の最多公演記録を更新「矢沢は幸せな男ですよ」/芸能/デイリースポーツ online",
+    "url": "https://www.daily.co.jp/gossip/2026/12/12/0021130676.shtml",
+    "domain": "daily.co.jp",
+    "tone": 5.38461538461539,
+    "date": "20261212143000",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "宮川花子さん、新婚当初から「金婚式が夢だった」4月に大助と結婚50年\"勲章\"手に旅立つ - スポニチ Sponichi Annex 芸能",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/12/kiji/20261212s00041000009000c.html",
+    "domain": "sponichi.co.jp",
+    "tone": 5.19230769230769,
+    "date": "20261212043000",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "ＮＥＷＳ増田貴久「キャラのかぶっている目黒蓮には見に行ってほしい」\"劇場で楽しむクリスマスショー\"をＰＲ/芸能/デイリースポーツ online",
+    "url": "https://www.daily.co.jp/gossip/2026/12/12/0021128363.shtml",
+    "domain": "daily.co.jp",
+    "tone": 5.14705882352941,
+    "date": "20261212001500",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "仙台の専門学校で「外国人100人乱闘」　SNS炎上でお詫び　投稿者「隠蔽体質」と批判",
+    "url": "https://www.sankei.com/article/20261212-IZJVYQYERZJNNGFAPMB4BIJPNU/",
+    "domain": "sankei.com",
+    "tone": -5.0314465408805,
+    "date": "20261212010000",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "シャンプーハット恋さん　宮川花子さんを追悼「新築祝いで…黄色い自転車を」「これからもずっと尊敬」 - スポニチ Sponichi Annex 芸能",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/12/kiji/20261212s000413H4165000c.html",
+    "domain": "sponichi.co.jp",
+    "tone": 4.93827160493827,
+    "date": "20261212081500",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "石原裕次郎さん　秘蔵映像をDVD化　長嶋茂雄さん、浅丘ルリ子、三波春夫さんらと　12・23発売　 - スポニチ Sponichi Annex 芸能",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/12/kiji/20261211s00041000366000c.html",
+    "domain": "sponichi.co.jp",
+    "tone": 4.83870967741935,
+    "date": "20261211201500",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "藤原紀香\"克典先輩\"と豪華デュエット「克典さんと歌わせていただけてうれしい」　昨年１月に高橋所属事務所「ケイダッシュ」と業務提携/芸能/デイリースポーツ online",
+    "url": "https://www.daily.co.jp/gossip/2026/12/12/0021128365.shtml",
+    "domain": "daily.co.jp",
+    "tone": 4.7713717693837,
+    "date": "20261212001500",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "【あす】チ・チャンウク、甘い歌声で5000人のファンを魅了　2023年の来日ファンミ、放送へ",
+    "url": "https://373news.com/news/national/oricon/detail/2498417/",
+    "domain": "373news.com",
+    "tone": 4.6875,
+    "date": "20261212083000",
+    "lang": "jpn",
+    "themes": [
+     "SCANDAL",
      "TAX_FNCACT_ACTOR"
     ]
    }
   ],
   "事件": [
    {
-    "title": "\"ルフィ事件 ボス\"渡辺優樹被告、判決前に接見応じる「こんな無計画な強盗、俺がやるわけない」　今後は経験をマンガに…\"犯罪に手を染める人を減らしたい\"",
-    "url": "https://news.livedoor.com/article/detail/33039617/",
+    "title": "【馬喰町駅突き落とし】容疑者の母親は「遺族への謝罪を拒否」　事件当日に見せていた「不可解な動き」とは？",
+    "url": "https://news.livedoor.com/article/detail/33041635/",
     "domain": "news.livedoor.com",
-    "tone": -3.77358490566038,
-    "date": "20261211121500",
+    "tone": -3.17460317460317,
+    "date": "20261212090000",
     "lang": "jpn",
     "themes": [
-     "CRIME_COMMON_ROBBERY",
+     "ARREST",
      "SOC_GENERALCRIME",
-     "TRIAL",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "ルフィ強盗のボスは渡辺優樹被告なのか　強盗致死で死刑求刑、証言どう判断　14日判決へ",
-    "url": "https://www.sankei.com/article/20261211-SPRCVBATXZMNVJMLHP5UFEJ7AQ/",
-    "domain": "sankei.com",
-    "tone": -7.2463768115942,
-    "date": "20261211001500",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "CRIME_COMMON_ROBBERY",
-     "SOC_GENERALCRIME",
-     "TRIAL",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "【独自】ルフィ事件の\"指示役\"渡辺優樹被告（42）に接見取材　「ホテルなどを売って被害者に弁償したい」",
-    "url": "https://news.livedoor.com/article/detail/33035077/",
-    "domain": "news.livedoor.com",
-    "tone": -5.76441102756892,
-    "date": "20261211040000",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "CRIME_COMMON_ROBBERY",
-     "TRIAL",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "7億円相当のコカイン32キロ密輸疑い、ペルー国籍の男逮捕　「納得いかない」と容疑否認",
-    "url": "https://www.sankei.com/article/20261211-KZ6KPDKVKBM23D44AOHKLXV67Y/",
-    "domain": "sankei.com",
-    "tone": -8.0,
-    "date": "20261211064500",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "TAX_FNCACT_CRIMINAL",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "コカイン３３キロ密輸容疑　スーツケースで、ペルー国籍の男逮捕―警視庁：時事ドットコム",
-    "url": "https://www.jiji.com/jc/article?k=2026121100754&g=soc",
-    "domain": "jiji.com",
-    "tone": -7.79661016949153,
-    "date": "20261211034500",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "TAX_FNCACT_CRIMINAL",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "「日本は警察に睨まれたら終わりなんですか」\"1か月半\"治療されず、がんは肝臓に転移…《現職刑事が捏造を認めた大川原化工機事件》無実の父を見殺しにされた\"長男の告白\"",
-    "url": "https://news.livedoor.com/article/detail/33035088/",
-    "domain": "news.livedoor.com",
-    "tone": -3.84615384615385,
-    "date": "20261211121500",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "IMMIGRATION",
-     "SOC_GENERALCRIME",
+     "TAX_DISEASE_DEPRESSION",
      "TAX_FNCACT_CRIMINAL",
      "TRIAL",
-     "WB_1014_CRIMINAL_JUSTICE",
-     "WB_2837_IMMIGRATION"
-    ]
-   },
-   {
-    "title": "バーベキュー帰り、砂浜にごみ10キロ埋めた疑い　男2人を書類送検 [神奈川県]：朝日新聞",
-    "url": "https://www.asahi.com/articles/ASVDB4FP7VDBULOB01WM.html",
-    "domain": "asahi.com",
-    "tone": -9.1324200913242,
-    "date": "20261211023000",
-    "lang": "jpn",
-    "themes": [
-     "TRIAL",
      "WB_1014_CRIMINAL_JUSTICE"
     ]
    },
    {
-    "title": "容疑者が事件前に別の歯科受診「治療気に食わない」　前歯のざらつき取れず不満か、広島",
-    "url": "https://www.sankei.com/article/20261211-D76ZKREVMBN2LCA62AOW3DYJIE/",
-    "domain": "sankei.com",
-    "tone": -6.1624649859944,
-    "date": "20261211021500",
-    "lang": "jpn",
-    "themes": [
-     "SOC_GENERALCRIME",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "発砲事件前、別の歯科受診／広島、容疑者「治療気に食わず」 | 全国ニュース",
-    "url": "http://www.shikoku-np.co.jp/national/social/20261211000085",
-    "domain": "shikoku-np.co.jp",
-    "tone": -5.6657223796034,
-    "date": "20261210230000",
-    "lang": "jpn",
-    "themes": [
-     "SOC_GENERALCRIME",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "発砲事件前、別の歯科受診 広島、容疑者「治療気に食わず」:主要:福島民友新聞社",
-    "url": "https://www.minyu-net.com/newspack/detail/2026121101000894",
-    "domain": "minyu-net.com",
-    "tone": -5.45977011494253,
-    "date": "20261210214500",
-    "lang": "jpn",
-    "themes": [
-     "SOC_GENERALCRIME",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "発砲事件前、別の歯科受診　広島、容疑者「治療気に食わず」",
-    "url": "https://373news.com/news/national/detail/2026121101000894/",
-    "domain": "373news.com",
-    "tone": -5.41310541310541,
-    "date": "20261210204500",
-    "lang": "jpn",
-    "themes": [
-     "SOC_GENERALCRIME",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "神奈川県警の不適正交通取り締まり　横浜地裁が元巡査部長に有罪判決 [神奈川県]：朝日新聞",
-    "url": "https://www.asahi.com/articles/ASVDC2FZCVDCULOB008M.html",
-    "domain": "asahi.com",
-    "tone": -9.29095354523227,
-    "date": "20261211123000",
+    "title": "「年収700万～800万円なのに、パチンコにハマり借金漬け」　妻をセメントに溶かしたのか…　三重・死体遺棄事件、容疑者の素顔",
+    "url": "https://news.livedoor.com/article/detail/33041638/",
+    "domain": "news.livedoor.com",
+    "tone": -3.16973415132924,
+    "date": "20261211233000",
     "lang": "jpn",
     "themes": [
      "ARREST",
-     "TRIAL",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "スマホ「海に捨てた」　野々市の女性殺人、容疑の男が供述｜社会｜石川のニュース｜北國新聞",
-    "url": "https://www.hokkoku.co.jp/articles/-/2318201",
-    "domain": "hokkoku.co.jp",
-    "tone": -8.82352941176471,
-    "date": "20261211094500",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "SOC_GENERALCRIME",
-     "TRIAL"
-    ]
-   },
-   {
-    "title": "Man arrested over attempted assault of woman walking home",
-    "url": "https://japantoday.com/category/crime/an-arrested-over-attempted-assault-of-woman-walking-home",
-    "domain": "japantoday.com",
-    "tone": -7.80141843971631,
-    "date": "20261211004500",
-    "lang": "eng",
-    "themes": [
-     "ARREST",
-     "SOC_GENERALCRIME",
-     "TRIAL"
-    ]
-   },
-   {
-    "title": "南相馬の強盗致傷、26歳男に懲役12年判決　弁護側は控訴の方針:福島ニュース:福島民友新聞社",
-    "url": "https://www.minyu-net.com/news/detail/2026121108195358285",
-    "domain": "minyu-net.com",
-    "tone": -6.81818181818182,
-    "date": "20261211001500",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "CRIME_COMMON_ROBBERY",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "ウィシュマさん遺族の国賠訴訟、11日判決　入管収容中の体調不良対応などの責任、どう判断：中日新聞Web",
-    "url": "https://www.chunichi.co.jp:443/article/1351784",
-    "domain": "chunichi.co.jp",
-    "tone": -5.70719602977668,
-    "date": "20261210224500",
-    "lang": "jpn",
-    "themes": [
-     "IMMIGRATION",
-     "SOC_GENERALCRIME",
-     "TRIAL",
-     "WB_1014_CRIMINAL_JUSTICE",
-     "WB_2837_IMMIGRATION"
-    ]
-   },
-   {
-    "title": "愛知・一宮の勤務先で社長にガソリンまく　名古屋地検が殺人予備と放火予備などの罪で81歳男を起訴、「かけるだけなら、けがはしないと思った」：中日新聞Web",
-    "url": "https://www.chunichi.co.jp:443/article/1351903",
-    "domain": "chunichi.co.jp",
-    "tone": -5.62130177514793,
-    "date": "20261210224500",
-    "lang": "jpn",
-    "themes": [
      "SOC_GENERALCRIME",
      "TRIAL",
      "WB_1014_CRIMINAL_JUSTICE"
     ]
    },
    {
-    "title": "菅家利和さん「おとなしくて優しい方」「だからこそ理不尽な目に」…足利事件で再審無罪、冤罪被害者支援に尽力",
-    "url": "https://www.yomiuri.co.jp/yomidr/article/20261210-GYT1T00441/",
-    "domain": "yomiuri.co.jp",
-    "tone": -3.8961038961039,
-    "date": "20261211051500",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "TRIAL",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "山口・下関市議「気が緩み…」　酒飲み自転車運転疑いで書類送検",
-    "url": "https://mainichi.jp/articles/20261211/k00/00m/310/312000c",
-    "domain": "mainichi.jp",
-    "tone": -2.48447204968944,
-    "date": "20261211111500",
-    "lang": "jpn",
-    "themes": [
-     "TRIAL"
-    ]
-   },
-   {
-    "title": "18歳女性殺害遺棄事件、男に拘禁刑19年求刑　検察側「強固な殺意に基づく残忍な犯行」 - 大分のニュースなら 大分合同新聞プレミアムオンライン Gate",
-    "url": "https://www.oita-press.co.jp/1010000000/2026/12/11/JDC2026121102445",
+    "title": "酒酔い運転容疑で佐伯市の70歳男を逮捕　走行していた他の車と接触事故 - 大分のニュースなら 大分合同新聞プレミアムオンライン Gate",
+    "url": "https://www.oita-press.co.jp/1010000000/2026/12/12/JDC2026121201401",
     "domain": "oita-press.co.jp",
-    "tone": -15.7276995305164,
-    "date": "20261211110000",
+    "tone": -12.6027397260274,
+    "date": "20261212103000",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "TAX_FNCACT_CRIMINAL",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "コカイン所持容疑でＺｅｅｂｒａさん次男を逮捕　証拠隠滅図った疑いも―警視庁：時事ドットコム",
+    "url": "https://www.jiji.com/jc/article?k=2026121200431&g=soc",
+    "domain": "jiji.com",
+    "tone": -8.38150289017341,
+    "date": "20261212064500",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "TAX_FNCACT_CRIMINAL",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "【馬喰町駅突き落とし】容疑者の母親がハマった「新興宗教」　父親を鉄アレイで殴ることも　「量刑は国民感情に基づくべき」",
+    "url": "https://news.livedoor.com/article/detail/33041636/",
+    "domain": "news.livedoor.com",
+    "tone": -4.88819552782111,
+    "date": "20261212023000",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "SOC_GENERALCRIME",
+     "TAX_DISEASE_DEPRESSION",
+     "TAX_FNCACT_CRIMINAL",
+     "TRIAL",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "猪苗代湖水上バイク事故、運転手の25歳男性を書類送検　同乗の17歳死亡:福島ニュース:福島民友新聞社",
+    "url": "https://www.minyu-net.com/news/detail/2026121207532958311",
+    "domain": "minyu-net.com",
+    "tone": -7.27272727272727,
+    "date": "20261211233000",
+    "lang": "jpn",
+    "themes": [
+     "TRIAL",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "馬喰町駅「事件の瞬間」AI偽画像が拡散　識者「怒り増幅」と警鐘 [情報操作]：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVDC1P8DVDCUTIL01RM.html",
+    "domain": "asahi.com",
+    "tone": -4.86187845303867,
+    "date": "20261212024500",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "SOC_GENERALCRIME",
+     "TRIAL",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "ペルーからコカイン密輸ルートか、粉末３２・８キロ持ち込んだ容疑者「雑貨屋で購入したもので納得いかない」",
+    "url": "https://www.yomiuri.co.jp/yomidr/article/20261211-GYT1T00259/",
+    "domain": "yomiuri.co.jp",
+    "tone": -6.02006688963211,
+    "date": "20261211150000",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "TAX_FNCACT_CRIMINAL",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "元自衛官の精神鑑定、見解相違は変わらず　岐阜市の陸自小銃発射事件公判、鑑定医2人出廷：中日新聞Web",
+    "url": "https://www.chunichi.co.jp:443/article/1352331",
+    "domain": "chunichi.co.jp",
+    "tone": -5.4726368159204,
+    "date": "20261211180000",
+    "lang": "jpn",
+    "themes": [
+     "CRIME_COMMON_ROBBERY",
+     "SOC_GENERALCRIME",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "空き家を狙った侵入盗相次ぐ、ベトナム人グループの組織的犯行か　5月～7月ごろ、福井県内の農村・山間部で被害 | 事件・事故 | 福井のニュース",
+    "url": "https://www.fukuishimbun.co.jp/articles/-/2770588",
+    "domain": "fukuishimbun.co.jp",
+    "tone": -4.55840455840456,
+    "date": "20261212093000",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "SOC_GENERALCRIME",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "「自宅で日本酒をコップ3杯飲んだ」\"酒酔い運転\"63歳女を現行犯逮捕　車同士の衝突事故で発覚｜KBCニュース",
+    "url": "https://kbc.co.jp/news/article.php?id=18680052&ymd=2026-12-12",
+    "domain": "kbc.co.jp",
+    "tone": -7.87878787878788,
+    "date": "20261212141500",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "TAX_FNCACT_CRIMINAL"
+    ]
+   },
+   {
+    "title": "『ラヴ上等』出演\"あっすん\"の雇用保険法違反での逮捕は「珍しいケース」　歌舞伎町弁護士が指摘する\"別件捜査\"の可能性",
+    "url": "https://news.livedoor.com/article/detail/33042871/",
+    "domain": "news.livedoor.com",
+    "tone": -5.28992878942014,
+    "date": "20261212054500",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "TAX_FNCACT_ACTOR",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "【Gateインパクト】書評～大分合同新聞読書欄から　竹花豊著者代表「『法の華』の正体を暴いた苦難の捜査の全貌」 - 大分のニュースなら 大分合同新聞プレミアムオンライン Gate",
+    "url": "https://www.oita-press.co.jp/1010000000/2026/12/12/JDC2026120801184",
+    "domain": "oita-press.co.jp",
+    "tone": -1.85676392572944,
+    "date": "20261212070000",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "TAX_FNCACT_CRIMINAL",
+     "TRIAL",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "［社説］イスラエル新政権　中東の緊張緩和へ軍事行動に歯止めを",
+    "url": "https://www.nikkei.com/article/DGXZQODK117P10R11C26A2000000/",
+    "domain": "nikkei.com",
+    "tone": -5.44554455445545,
+    "date": "20261212110000",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "SOC_GENERALCRIME",
+     "TAX_FNCACT_CRIMINAL"
+    ]
+   },
+   {
+    "title": "「元軍人が関与」キーウで車爆発、軍幹部ら4人死亡　異例の個人標的？テロ事件で捜査",
+    "url": "https://www.sankei.com/article/20261212-UKQRFO2RYFJEFPMFISHJROIKDQ/",
+    "domain": "sankei.com",
+    "tone": -4.22535211267606,
+    "date": "20261212081500",
+    "lang": "jpn",
+    "themes": [
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "中国の越境弾圧に日米英など13カ国が懸念声明　国連総会委　中国は日欧米に反省要求",
+    "url": "https://www.sankei.com/article/20261212-2EFJ6HWZW5EWJGLEN5VCSMLLME/",
+    "domain": "sankei.com",
+    "tone": -4.12890231621349,
+    "date": "20261212081500",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "IMMIGRATION",
+     "SOC_GENERALCRIME",
+     "TAX_FNCACT_CRIMINAL",
+     "WB_2837_IMMIGRATION"
+    ]
+   },
+   {
+    "title": "キーウで車両爆発、ウクライナ軍高官3人死亡　「テロ行為」として捜査 | ニューズウィーク日本版 オフィシャルサイト",
+    "url": "https://www.newsweekjapan.jp/articles/-/343030",
+    "domain": "newsweekjapan.jp",
+    "tone": -3.57529794149512,
+    "date": "20261211153000",
+    "lang": "jpn",
+    "themes": [
+     "TAX_FNCACT_CRIMINAL",
+     "TRIAL",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "『LOST10』ラスト10秒で\"新展開\"　ネット騒然→次週最終回 | ORICON NEWS | 国内海外のニュース",
+    "url": "http://373news.com/news/national/oricon/detail/2499210/",
+    "domain": "373news.com",
+    "tone": -3.45489443378119,
+    "date": "20261211150000",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "TAX_FNCACT_ACTOR",
+     "TAX_FNCACT_CRIMINAL",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "岩手日報ONLINE",
+    "url": "https://www.iwate-np.co.jp/article/oricon/2499210",
+    "domain": "iwate-np.co.jp",
+    "tone": -3.39321357285429,
+    "date": "20261211150000",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "TAX_FNCACT_ACTOR",
+     "TAX_FNCACT_CRIMINAL",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "《自衛官暴行死を2カ月半沈黙》小泉防衛相　中国大使館侵入事件、国歌斉唱問題に続く\"お粗末対応\"に批判噴出",
+    "url": "https://news.livedoor.com/article/detail/33042974/",
+    "domain": "news.livedoor.com",
+    "tone": -3.29787234042553,
+    "date": "20261212090000",
+    "lang": "jpn",
+    "themes": [
+     "SCANDAL",
+     "TAX_FNCACT_SINGER",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "「トレカ納品中、ナイフで脅された」数百万円分被害？　強盗致傷事件 [東京都]：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVDC4RCZVDCUTIL004M.html",
+    "domain": "asahi.com",
+    "tone": -3.16455696202532,
+    "date": "20261211170000",
+    "lang": "jpn",
+    "themes": [
+     "CRIME_COMMON_ROBBERY"
+    ]
+   },
+   {
+    "title": "陸自3等陸尉「私的訓練」死亡事件　「このままでは...」真山仁氏、別の懸念を指摘",
+    "url": "https://www.j-cast.com/2026/12/12519762.html",
+    "domain": "j-cast.com",
+    "tone": -2.94117647058824,
+    "date": "20261212063000",
+    "lang": "jpn",
+    "themes": [
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "世田谷一家殺人まもなく26年、未解決のまま「1件でも多く情報を」 [東京都]：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVDD218QVDDUTIL00DM.html",
+    "domain": "asahi.com",
+    "tone": -2.84090909090909,
+    "date": "20261212113000",
+    "lang": "jpn",
+    "themes": [
+     "SOC_GENERALCRIME",
+     "TAX_FNCACT_CRIMINAL",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "海外から人気「ゴールデン街」標的に　旅行者狙うぼったくり急増",
+    "url": "https://mainichi.jp/articles/20261211/k00/00m/310/191000c",
+    "domain": "mainichi.jp",
+    "tone": -2.24089635854342,
+    "date": "20261212000000",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "TAX_FNCACT_CRIMINAL",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "BREAKERZ『コナン』新OPテーマ担当　10曲目のタッグで6年ぶり「Luv never die」",
+    "url": "https://www.the-miyanichi.co.jp/oricon/1336526.html",
+    "domain": "the-miyanichi.co.jp",
+    "tone": -0.379506641366224,
+    "date": "20261212103000",
+    "lang": "jpn",
+    "themes": [
+     "SOC_GENERALCRIME",
+     "TAX_FNCACT_CRIMINAL",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "小型機墜落事故、運輸安全委が調査を開始　本田航空の大分事業所で聞き取り - 大分のニュースなら 大分合同新聞プレミアムオンライン Gate",
+    "url": "https://www.oita-press.co.jp/1010000000/2026/12/12/JDC2026121200738",
+    "domain": "oita-press.co.jp",
+    "tone": -11.5789473684211,
+    "date": "20261212070000",
     "lang": "jpn",
     "themes": [
      "SOC_GENERALCRIME",
@@ -699,87 +753,94 @@
     ]
    },
    {
-    "title": "Cambodia's top court affirms conviction of senior opposition figure",
-    "url": "https://asia.nikkei.com/politics/cambodia-s-top-court-affirms-conviction-of-senior-opposition-figure",
-    "domain": "asia.nikkei.com",
-    "tone": -10.0250626566416,
-    "date": "20261211101500",
+    "title": "小型機不明、機体所有の本田航空は過去にも訓練中事故　情報収集などの対応に追われる - 大分のニュースなら 大分合同新聞プレミアムオンライン Gate",
+    "url": "https://www.oita-press.co.jp/1010000000/2026/12/11/JDC2026121102327",
+    "domain": "oita-press.co.jp",
+    "tone": -11.2709832134293,
+    "date": "20261211154500",
+    "lang": "jpn",
+    "themes": [
+     "SOC_GENERALCRIME",
+     "WB_1014_CRIMINAL_JUSTICE",
+     "WB_1620_ELDERLY"
+    ]
+   },
+   {
+    "title": "特殊詐欺被害、大分県内11月末で700件25億５千万円　過去最悪の昨年１年間をすでに上回る - 大分のニュースなら 大分合同新聞プレミアムオンライン Gate",
+    "url": "https://www.oita-press.co.jp/1010000000/2026/12/11/JDC2026121101842",
+    "domain": "oita-press.co.jp",
+    "tone": -11.1111111111111,
+    "date": "20261211154500",
+    "lang": "jpn",
+    "themes": [
+     "SOC_GENERALCRIME",
+     "WB_1014_CRIMINAL_JUSTICE",
+     "WB_1620_ELDERLY"
+    ]
+   },
+   {
+    "title": "大分市でアパートの１室焼ける　けが人や延焼なし - 大分のニュースなら 大分合同新聞プレミアムオンライン Gate",
+    "url": "https://www.oita-press.co.jp/1010000000/2026/12/12/JDC2026121201992",
+    "domain": "oita-press.co.jp",
+    "tone": -11.0803324099723,
+    "date": "20261212103000",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "Police officer fires warning shot into the air after being confronted by knife-wielding man",
+    "url": "https://japantoday.com/category/crime/police-officer-fires-warning-shot-into-the-air-after-being-confronted-by-knife-wielding-man",
+    "domain": "japantoday.com",
+    "tone": -8.07453416149068,
+    "date": "20261211224500",
     "lang": "eng",
     "themes": [
      "ARREST",
-     "SOC_GENERALCRIME",
-     "TAX_FNCACT_CRIMINAL",
-     "TRIAL"
-    ]
-   },
-   {
-    "title": "裁判長「公文書の信用性害した」　神奈川県警交通不正で有罪判決",
-    "url": "https://mainichi.jp/articles/20261211/k00/00m/310/260000c",
-    "domain": "mainichi.jp",
-    "tone": -9.52380952380952,
-    "date": "20261211100000",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
      "SOC_GENERALCRIME"
     ]
    },
    {
-    "title": "３尉の遺体、検視要請で事件発覚 医療機関、青森県警に｜全国のニュース｜Web東奥",
-    "url": "https://www.toonippo.co.jp/articles/-/2422062",
-    "domain": "toonippo.co.jp",
-    "tone": -5.32544378698225,
-    "date": "20261210211500",
-    "lang": "jpn",
-    "themes": [
-     "SOC_GENERALCRIME",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "３尉の遺体、検視要請で事件発覚／医療機関、青森県警に | 全国ニュース",
-    "url": "http://www.shikoku-np.co.jp/national/social/20261211000089",
-    "domain": "shikoku-np.co.jp",
-    "tone": -5.30973451327434,
-    "date": "20261210230000",
-    "lang": "jpn",
-    "themes": [
-     "SOC_GENERALCRIME",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "３尉の遺体、検視要請で事件発覚 医療機関、青森県警に:社会:福島民友新聞社",
-    "url": "https://www.minyu-net.com/newspack/detail/2026121101000901",
-    "domain": "minyu-net.com",
-    "tone": -5.26315789473684,
-    "date": "20261210214500",
-    "lang": "jpn",
-    "themes": [
-     "SOC_GENERALCRIME",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "裁判Plus 司法のリアル：亡き息子に「大麻乱用」投稿　デジタル社会で死者の尊厳守れるか",
-    "url": "https://mainichi.jp/articles/20261210/k00/00m/040/036000c",
-    "domain": "mainichi.jp",
-    "tone": -5.14285714285714,
-    "date": "20261211000000",
+    "title": "女子大生、携帯見つからず　不明後間もなく死亡か―神奈川県警など・宮城２遺体：時事ドットコム",
+    "url": "https://www.jiji.com/jc/article?k=2026121200443&g=soc",
+    "domain": "jiji.com",
+    "tone": -5.56900726392252,
+    "date": "20261212074500",
     "lang": "jpn",
     "themes": [
      "ARREST",
-     "CRIME_COMMON_ROBBERY",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "私的訓練「いじめのよう」　検視要請で事件発覚 - スポニチ Sponichi Annex 社会",
+    "url": "https://www.sponichi.co.jp/society/news/2026/12/12/kiji/20261212s00042000056000c.html",
+    "domain": "sponichi.co.jp",
+    "tone": -5.06666666666667,
+    "date": "20261212001500",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "ロシアに拘束された北海道新聞記者の審理　国境なき記者団報道官「明らかに日本政府にメッセージを送ろうとしている」",
+    "url": "https://www.j-cast.com/2026/12/12519761.html",
+    "domain": "j-cast.com",
+    "tone": -4.8048048048048,
+    "date": "20261212063000",
+    "lang": "jpn",
+    "themes": [
      "TAX_FNCACT_CRIMINAL",
      "WB_1014_CRIMINAL_JUSTICE"
     ]
    },
    {
-    "title": "事件発覚のきっかけは、医療機関による検死要請　自衛官参加の松本市の私的｢訓練｣｜信濃毎日新聞デジタル　信州・長野県のニュースサイト",
-    "url": "https://www.shinmai.co.jp/news/article/gf01dcdkh806gaeo67bq10tg",
-    "domain": "shinmai.co.jp",
-    "tone": -4.9438202247191,
-    "date": "20261211034500",
+    "title": "陸自3尉が私的訓練後に死亡した件について、大竹まことや青木理が議論",
+    "url": "http://www.joqr.co.jp/news/article/187415/",
+    "domain": "joqr.co.jp",
+    "tone": -4.1970802919708,
+    "date": "20261211160000",
     "lang": "jpn",
     "themes": [
      "SOC_GENERALCRIME",
@@ -787,166 +848,70 @@
     ]
    },
    {
-    "title": "運動員買収「指示していない」　入江伸子・元都民ファ都議が初公判で起訴内容を否認",
-    "url": "https://www.sankei.com/article/20261211-FMNOZIPJLZLOFDVXRRNZJXU7NU/",
+    "title": "【注意喚起】「はてなブログ」の不正アクセス事件と、時を同じくして発生したCMS管理画面への執拗な不正ログイン試行について：平凡でもフルーツでもなく、、、：オルタナティブ・ブログ",
+    "url": "https://blogs.itmedia.co.jp/yasusasaki/2026/12/cms_1.html",
+    "domain": "blogs.itmedia.co.jp",
+    "tone": -4.05616224648986,
+    "date": "20261212041500",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "［社説］入管収容者死亡　国は人命への責任自覚せよ",
+    "url": "https://www.nikkei.com/article/DGXZQODK121OB0S6A211C2000000/",
+    "domain": "nikkei.com",
+    "tone": -3.47490347490347,
+    "date": "20261212134500",
+    "lang": "jpn",
+    "themes": [
+     "ARREST",
+     "IMMIGRATION",
+     "WB_1014_CRIMINAL_JUSTICE",
+     "WB_2837_IMMIGRATION"
+    ]
+   },
+   {
+    "title": "カタルーニャ独立運動指導者帰国　スペインのプチデモン元州首相 | 共同通信　ニュース",
+    "url": "https://www.okinawatimes.co.jp/articles/-/1987267",
+    "domain": "okinawatimes.co.jp",
+    "tone": 2.49376558603491,
+    "date": "20261212140000",
+    "lang": "jpn",
+    "themes": [
+     "TAX_FNCACT_CRIMINAL",
+     "WB_1014_CRIMINAL_JUSTICE"
+    ]
+   },
+   {
+    "title": "【Kindleセール】99円〜・2500冊以上「KADOKAWA Kindle本フェア」まったく最近の探偵ときたら・無職転生・夜は短し歩けよ乙女・気になってる人が男じゃなかった・幼女戦記・涼宮ハルヒの直観・ビブリア古書堂の事件手帖など（12/17まで）",
+    "url": "https://netaful.jp/kindle-sale/0218973.html",
+    "domain": "netaful.jp",
+    "tone": 2.45398773006135,
+    "date": "20261211233000",
+    "lang": "jpn",
+    "themes": []
+   },
+   {
+    "title": "米商務長官、輸出規制違反「さらに起訴」　半導体中国流出でエヌビディア首脳「対策強化」",
+    "url": "https://www.sankei.com/article/20261212-JAWBKKLB3FJDXKD5XADROVNPJU/",
     "domain": "sankei.com",
-    "tone": -4.65753424657534,
-    "date": "20261211104500",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "声荒らげ治療不満、突然発砲か　死亡の容疑者、歯科医院長に―広島：時事ドットコム",
-    "url": "https://www.jiji.com/jc/article?k=2026121100196&g=soc",
-    "domain": "jiji.com",
-    "tone": -3.98936170212766,
-    "date": "20261211061500",
-    "lang": "jpn",
-    "themes": [
-     "SOC_GENERALCRIME",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "死亡の大学生、歯形で特定　容疑者との接点調べる　宮城2遺体",
-    "url": "https://mainichi.jp/articles/20261211/k00/00m/040/395000c",
-    "domain": "mainichi.jp",
-    "tone": -3.6697247706422,
-    "date": "20261211133000",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "遺体なき死体遺棄事件、立証への壁高く　状況証拠積み重ね「遺体を動かしている事実はある」：中日新聞Web",
-    "url": "https://www.chunichi.co.jp:443/article/1351904",
-    "domain": "chunichi.co.jp",
-    "tone": -3.35570469798658,
-    "date": "20261210224500",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "座ったまま至近距離から撃たれたか　歯科医院発砲事件、死亡の院長 [広島県]：朝日新聞",
-    "url": "https://www.asahi.com/articles/ASVDC146NVDCPITB007M.html",
-    "domain": "asahi.com",
-    "tone": -3.15533980582524,
-    "date": "20261211073000",
-    "lang": "jpn",
-    "themes": [
-     "SOC_GENERALCRIME",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "白ナンバーを緑に？　偽造プレートでトラックを走らせた疑い、男逮捕 [東京都]：朝日新聞",
-    "url": "https://www.asahi.com/articles/ASVDB3410VDBUTIL00RM.html",
-    "domain": "asahi.com",
-    "tone": -2.84900284900285,
-    "date": "20261211023000",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "SOC_GENERALCRIME"
-    ]
-   },
-   {
-    "title": "ノーベル平和賞のピレイ氏、米ロのＩＣＣ攻撃を「恥ずべき」と非難：時事ドットコム",
-    "url": "https://www.jiji.com/jc/article?k=20261211049693a&g=afp",
-    "domain": "jiji.com",
-    "tone": -2.49554367201426,
-    "date": "20261211081500",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "SOC_GENERALCRIME",
-     "TAX_FNCACT_CRIMINAL",
-     "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "元衆院議員・亀岡偉民被告、控訴取り下げか　12月15日に福島で会見　公選法違反事件:福島ニュース:福島民友新聞社",
-    "url": "https://www.minyu-net.com/news/detail/2026121107494058277",
-    "domain": "minyu-net.com",
-    "tone": -1.81818181818182,
-    "date": "20261211001500",
+    "tone": -1.92771084337349,
+    "date": "20261212020000",
     "lang": "jpn",
     "themes": []
    },
    {
-    "title": "「特捜色」払拭へ在籍経験ない新部長　相次ぐ検察不祥事に異例の一手：朝日新聞",
-    "url": "https://www.asahi.com/articles/ASVDC1H7QVDCUTIL012M.html",
-    "domain": "asahi.com",
-    "tone": -1.55555555555556,
-    "date": "20261211073000",
+    "title": "水道料金、市町徴収分引き上げ　三重県企業庁改定案　10年度から最大10％　県議会常任委",
+    "url": "https://www.isenp.co.jp/2026/12/12/157470/%E6%B0%B4%E9%81%93%E6%96%99%E9%87%91%E3%80%81%E5%B8%82%E7%94%BA%E5%BE%B4%E5%8F%8E%E5%88%86%E5%BC%95%E3%81%8D%E4%B8%8A%E3%81%92%E3%80%80%E4%B8%89%E9%87%8D%E7%9C%8C%E4%BC%81%E6%A5%AD%E5%BA%81%E6%94%B9/",
+    "domain": "isenp.co.jp",
+    "tone": -1.80383314543405,
+    "date": "20261212014500",
     "lang": "jpn",
     "themes": [
-     "ARREST",
-     "SCANDAL",
-     "TAX_FNCACT_CRIMINAL",
-     "TRIAL",
+     "BULLYING",
+     "HARASSMENT",
+     "SOC_GENERALCRIME",
      "WB_1014_CRIMINAL_JUSTICE"
-    ]
-   },
-   {
-    "title": "紺野ぶるま、高校時代に\"露出狂\"の逮捕に貢献　人生で20回も遭遇…\"引き寄せる体質\"に言及：紀伊民報AGARA｜和歌山県のニュースサイト",
-    "url": "https://www.agara.co.jp/article/725270",
-    "domain": "agara.co.jp",
-    "tone": -1.24069478908189,
-    "date": "20261211044500",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "TAX_FNCACT_ACTOR",
-     "TAX_FNCACT_CRIMINAL",
-     "TAX_FNCACT_ENTERTAINER"
-    ]
-   },
-   {
-    "title": "「知り合いが被害者と容疑者に」広島・歯科医院発砲事件、戸惑う声も [広島県]：朝日新聞",
-    "url": "https://www.asahi.com/articles/ASVDC0BS3VDCPITB00HM.html",
-    "domain": "asahi.com",
-    "tone": -1.08695652173913,
-    "date": "20261211023000",
-    "lang": "jpn",
-    "themes": []
-   },
-   {
-    "title": "中国移民死亡、社会に衝撃／ＳＮＳで論争、大規模デモも | 全国ニュース",
-    "url": "http://www.shikoku-np.co.jp/national/main/20261211000545",
-    "domain": "shikoku-np.co.jp",
-    "tone": -10.6699751861042,
-    "date": "20261211080000",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "IMMIGRATION",
-     "SOC_GENERALCRIME",
-     "WB_1014_CRIMINAL_JUSTICE",
-     "WB_2837_IMMIGRATION"
-    ]
-   },
-   {
-    "title": "中国移民死亡、社会に衝撃　ＳＮＳで論争、大規模デモも",
-    "url": "https://373news.com/news/national/detail/2026121101002040/",
-    "domain": "373news.com",
-    "tone": -10.5263157894737,
-    "date": "20261211071500",
-    "lang": "jpn",
-    "themes": [
-     "ARREST",
-     "IMMIGRATION",
-     "SOC_GENERALCRIME",
-     "WB_1014_CRIMINAL_JUSTICE",
-     "WB_2837_IMMIGRATION"
     ]
    }
   ]

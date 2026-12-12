@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "prev_keys": [
   "inequality",
   "scarcity",
@@ -16,7 +16,7 @@
   "inequality",
   "scarcity",
   "ethnic",
-  "childcare",
+  "marital",
   "disability",
   "elderly",
   "harass",
@@ -24,8 +24,16 @@
   "precarious",
   "hetero"
  ],
- "swap": null,
+ "swap": {
+  "in": "marital",
+  "out": "childcare"
+ },
  "history": [
+  {
+   "date": "2026-12-12",
+   "in": "marital",
+   "out": "childcare"
+  },
   {
    "date": "2026-12-07",
    "in": "childcare",
