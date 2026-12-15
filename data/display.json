@@ -1,18 +1,6 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-15",
  "prev_keys": [
-  "inequality",
-  "scarcity",
-  "ethnic",
-  "marital",
-  "disability",
-  "elderly",
-  "harass",
-  "mental",
-  "precarious",
-  "hetero"
- ],
- "keys": [
   "inequality",
   "scarcity",
   "ethnic",
@@ -24,11 +12,28 @@
   "ai_jobs",
   "hetero"
  ],
+ "keys": [
+  "inequality",
+  "scarcity",
+  "ethnic",
+  "marital",
+  "disability",
+  "elderly",
+  "harass",
+  "mental",
+  "precarious",
+  "hetero"
+ ],
  "swap": {
-  "in": "ai_jobs",
-  "out": "precarious"
+  "in": "precarious",
+  "out": "ai_jobs"
  },
  "history": [
+  {
+   "date": "2026-12-15",
+   "in": "precarious",
+   "out": "ai_jobs"
+  },
   {
    "date": "2026-12-13",
    "in": "ai_jobs",
