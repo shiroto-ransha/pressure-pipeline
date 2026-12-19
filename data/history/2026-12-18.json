@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-18",
+ "backend": "gkg-files",
+ "sample": 1,
+ "generated": "2026-12-19 09:55",
+ "files_expected": 192,
+ "files_ok": 192,
+ "items": {
+  "inequality": {
+   "jp": {
+    "n": 55,
+    "tone": -1.56
+   },
+   "ref": {
+    "n": 2,
+    "tone": -4.09
+   }
+  },
+  "scarcity": {
+   "jp": {
+    "n": 25,
+    "tone": -1.3
+   },
+   "ref": {
+    "n": 2,
+    "tone": -4.51
+   }
+  },
+  "ethnic": {
+   "jp": {
+    "n": 14,
+    "tone": -1.84
+   },
+   "ref": {
+    "n": 2,
+    "tone": -1.43
+   }
+  },
+  "isolation": {
+   "jp": {
+    "n": 2,
+    "tone": 1.2
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  },
+  "objectify": {
+   "jp": {
+    "n": 2,
+    "tone": -1.8
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  },
+  "service": {
+   "jp": {
+    "n": 0,
+    "tone": null
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  },
+  "harass": {
+   "jp": {
+    "n": 11,
+    "tone": -2.67
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  },
+  "marital": {
+   "jp": {
+    "n": 5,
+    "tone": -1.8
+   },
+   "ref": {
+    "n": 2,
+    "tone": -2.19
+   }
+  },
+  "hetero": {
+   "jp": {
+    "n": 17,
+    "tone": 1.89
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  },
+  "precarious": {
+   "jp": {
+    "n": 9,
+    "tone": 0.54
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  }
+ },
+ "candidates": {
+  "flaming": {
+   "jp": {
+    "n": 1,
+    "tone": -1.92
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  },
+  "ai_jobs": {
+   "jp": {
+    "n": 7,
+    "tone": 0.76
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  },
+  "overwork": {
+   "jp": {
+    "n": 3,
+    "tone": -0.09
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  },
+  "caregiving": {
+   "jp": {
+    "n": 4,
+    "tone": 0.43
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  },
+  "childcare": {
+   "jp": {
+    "n": 5,
+    "tone": 1.7
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  },
+  "disability": {
+   "jp": {
+    "n": 17,
+    "tone": 0.5
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  },
+  "mental": {
+   "jp": {
+    "n": 17,
+    "tone": -1.73
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  },
+  "gender_gap": {
+   "jp": {
+    "n": 2,
+    "tone": -2.49
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  },
+  "elderly": {
+   "jp": {
+    "n": 36,
+    "tone": -0.37
+   },
+   "ref": {
+    "n": 1,
+    "tone": -1.23
+   }
+  },
+  "dv": {
+   "jp": {
+    "n": 0,
+    "tone": null
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  },
+  "fraud": {
+   "jp": {
+    "n": 3,
+    "tone": -1.9
+   },
+   "ref": {
+    "n": 0,
+    "tone": null
+   }
+  }
+ },
+ "totals": {
+  "jp": 2270,
+  "ref": 9
+ }
+}
