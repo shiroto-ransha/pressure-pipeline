@@ -1,10 +1,10 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "prev_keys": [
   "inequality",
   "scarcity",
   "ethnic",
-  "marital",
+  "caregiving",
   "disability",
   "elderly",
   "harass",
@@ -21,14 +21,19 @@
   "elderly",
   "harass",
   "mental",
-  "precarious",
+  "ai_jobs",
   "hetero"
  ],
  "swap": {
-  "in": "caregiving",
-  "out": "marital"
+  "in": "ai_jobs",
+  "out": "precarious"
  },
  "history": [
+  {
+   "date": "2026-12-20",
+   "in": "ai_jobs",
+   "out": "precarious"
+  },
   {
    "date": "2026-12-19",
    "in": "caregiving",
