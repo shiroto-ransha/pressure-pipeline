@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "prev_keys": [
   "inequality",
   "scarcity",
@@ -9,7 +9,7 @@
   "elderly",
   "harass",
   "mental",
-  "precarious",
+  "ai_jobs",
   "hetero"
  ],
  "keys": [
@@ -24,10 +24,7 @@
   "ai_jobs",
   "hetero"
  ],
- "swap": {
-  "in": "ai_jobs",
-  "out": "precarious"
- },
+ "swap": null,
  "history": [
   {
    "date": "2026-12-20",
