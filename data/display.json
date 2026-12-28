@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "prev_keys": [
   "inequality",
   "scarcity",
@@ -9,7 +9,7 @@
   "elderly",
   "harass",
   "mental",
-  "ai_jobs",
+  "childcare",
   "hetero"
  ],
  "keys": [
@@ -24,10 +24,7 @@
   "childcare",
   "hetero"
  ],
- "swap": {
-  "in": "childcare",
-  "out": "ai_jobs"
- },
+ "swap": null,
  "history": [
   {
    "date": "2026-12-26",
