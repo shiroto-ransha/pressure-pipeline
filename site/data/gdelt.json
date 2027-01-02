@@ -1,65 +1,33 @@
 {
- "asof": "2026-12-31",
+ "asof": "2027-01-01",
  "window": "1d",
  "backend": "gkg-files",
  "source": "The GDELT Project (https://www.gdeltproject.org/)",
  "trend_dates": [
-  "2026-12-25",
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
  "display_rule": "この7日の記事の数で、表示の外にある項目が表示中のいちばん少ない項目を上回ったら、1日に1つだけ入れかえる",
  "items": {
-  "inequality": {
-   "name": "お金の格差（貧困・生活の苦しさ）",
-   "kind": "pressure",
-   "jp": {
-    "n": 6,
-    "tone": 1.41,
-    "trend": [
-     50,
-     41,
-     16,
-     30,
-     27,
-     16,
-     6
-    ]
-   },
-   "ref": {
-    "n": 0,
-    "tone": null,
-    "trend": [
-     0,
-     0,
-     1,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "score7": 186,
-   "is_new": false
-  },
   "elderly": {
    "name": "高齢者への見方・老後の不安",
    "kind": "candidate",
    "jp": {
-    "n": 26,
-    "tone": -2.8,
+    "n": 31,
+    "tone": -1.67,
     "trend": [
-     46,
      21,
      21,
      15,
      32,
      23,
-     26
+     26,
+     31
     ]
    },
    "ref": {
@@ -68,29 +36,125 @@
     "trend": [
      0,
      0,
-     0,
      1,
+     0,
      0,
      0,
      0
     ]
    },
-   "score7": 184,
+   "score7": 169,
+   "is_new": false
+  },
+  "inequality": {
+   "name": "お金の格差（貧困・生活の苦しさ）",
+   "kind": "pressure",
+   "jp": {
+    "n": 13,
+    "tone": 0.04,
+    "trend": [
+     41,
+     16,
+     30,
+     27,
+     16,
+     6,
+     13
+    ]
+   },
+   "ref": {
+    "n": 1,
+    "tone": -0.74,
+    "trend": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "score7": 149,
    "is_new": false
   },
   "harass": {
    "name": "パワハラ・いじめ",
    "kind": "pressure",
    "jp": {
-    "n": 6,
-    "tone": -2.52,
+    "n": 4,
+    "tone": -1.29,
     "trend": [
-     32,
      29,
      19,
      15,
      7,
      15,
+     6,
+     4
+    ]
+   },
+   "ref": {
+    "n": 0,
+    "tone": null,
+    "trend": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "score7": 95,
+   "is_new": false
+  },
+  "scarcity": {
+   "name": "物価高・お金の先行きへの不安",
+   "kind": "pressure",
+   "jp": {
+    "n": 16,
+    "tone": -0.45,
+    "trend": [
+     11,
+     7,
+     8,
+     13,
+     5,
+     15,
+     16
+    ]
+   },
+   "ref": {
+    "n": 0,
+    "tone": null,
+    "trend": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "score7": 75,
+   "is_new": false
+  },
+  "ethnic": {
+   "name": "外国にルーツがある人への偏見",
+   "kind": "pressure",
+   "jp": {
+    "n": 6,
+    "tone": -0.09,
+    "trend": [
+     3,
+     5,
+     13,
+     9,
+     15,
+     4,
      6
     ]
    },
@@ -101,28 +165,190 @@
      0,
      0,
      0,
-     1,
+     0,
      0,
      0,
      0
     ]
    },
-   "score7": 123,
+   "score7": 55,
    "is_new": false
   },
-  "ethnic": {
-   "name": "外国にルーツがある人への偏見",
+  "mental": {
+   "name": "心の不調への偏見",
+   "kind": "candidate",
+   "jp": {
+    "n": 2,
+    "tone": -0.33,
+    "trend": [
+     10,
+     5,
+     9,
+     3,
+     5,
+     3,
+     2
+    ]
+   },
+   "ref": {
+    "n": 0,
+    "tone": null,
+    "trend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "score7": 37,
+   "is_new": false
+  },
+  "disability": {
+   "name": "障害のある人への偏見",
+   "kind": "candidate",
+   "jp": {
+    "n": 3,
+    "tone": -2.21,
+    "trend": [
+     3,
+     3,
+     12,
+     5,
+     6,
+     3,
+     3
+    ]
+   },
+   "ref": {
+    "n": 0,
+    "tone": null,
+    "trend": [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "score7": 35,
+   "is_new": false
+  },
+  "hetero": {
+   "name": "恋愛や性のあり方の「ふつう」",
+   "kind": "pressure",
+   "jp": {
+    "n": 8,
+    "tone": 2.0,
+    "trend": [
+     4,
+     5,
+     3,
+     9,
+     3,
+     2,
+     8
+    ]
+   },
+   "ref": {
+    "n": 0,
+    "tone": null,
+    "trend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "score7": 34,
+   "is_new": false
+  },
+  "childcare": {
+   "name": "子育ての負担",
+   "kind": "candidate",
+   "jp": {
+    "n": 2,
+    "tone": 0.56,
+    "trend": [
+     12,
+     1,
+     6,
+     0,
+     3,
+     2,
+     2
+    ]
+   },
+   "ref": {
+    "n": 0,
+    "tone": null,
+    "trend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "score7": 26,
+   "is_new": false
+  },
+  "flaming": {
+   "name": "ネットでの炎上・集団での攻撃",
+   "kind": "candidate",
+   "jp": {
+    "n": 0,
+    "tone": null,
+    "trend": [
+     12,
+     1,
+     3,
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   "ref": {
+    "n": 0,
+    "tone": null,
+    "trend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "score7": 18,
+   "is_new": true
+  }
+ },
+ "candidates": {
+  "isolation": {
+   "name": "ひとりぼっち・居場所のなさ",
    "kind": "pressure",
    "jp": {
     "n": 4,
-    "tone": 1.25,
+    "tone": 0.14,
     "trend": [
-     21,
+     0,
+     1,
+     0,
+     1,
      3,
-     5,
-     13,
-     9,
-     15,
+     7,
      4
     ]
    },
@@ -139,150 +365,52 @@
      0
     ]
    },
-   "score7": 70,
-   "is_new": false
+   "score7": 16
   },
-  "scarcity": {
-   "name": "物価高・お金の先行きへの不安",
+  "marital": {
+   "name": "結婚・出産へのプレッシャー",
    "kind": "pressure",
    "jp": {
-    "n": 15,
-    "tone": -1.22,
-    "trend": [
-     5,
-     11,
-     7,
-     8,
-     13,
-     5,
-     15
-    ]
-   },
-   "ref": {
     "n": 0,
     "tone": null,
     "trend": [
      0,
-     0,
-     0,
-     0,
-     0,
-     1,
-     0
-    ]
-   },
-   "score7": 64,
-   "is_new": false
-  },
-  "mental": {
-   "name": "心の不調への偏見",
-   "kind": "candidate",
-   "jp": {
-    "n": 3,
-    "tone": -2.32,
-    "trend": [
-     12,
-     10,
      5,
-     9,
-     3,
-     5,
-     3
-    ]
-   },
-   "ref": {
-    "n": 0,
-    "tone": null,
-    "trend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "score7": 47,
-   "is_new": false
-  },
-  "childcare": {
-   "name": "子育ての負担",
-   "kind": "candidate",
-   "jp": {
-    "n": 2,
-    "tone": -0.63,
-    "trend": [
-     14,
-     12,
-     1,
-     6,
-     0,
-     3,
-     2
-    ]
-   },
-   "ref": {
-    "n": 0,
-    "tone": null,
-    "trend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "score7": 38,
-   "is_new": false
-  },
-  "disability": {
-   "name": "障害のある人への偏見",
-   "kind": "candidate",
-   "jp": {
-    "n": 3,
-    "tone": -0.74,
-    "trend": [
-     4,
-     3,
-     3,
-     12,
-     5,
-     6,
-     3
-    ]
-   },
-   "ref": {
-    "n": 0,
-    "tone": null,
-    "trend": [
-     0,
-     0,
-     0,
      2,
+     1,
+     1,
+     7,
+     0
+    ]
+   },
+   "ref": {
+    "n": 0,
+    "tone": null,
+    "trend": [
+     0,
+     0,
+     0,
+     0,
      0,
      0,
      0
     ]
    },
-   "score7": 36,
-   "is_new": false
+   "score7": 16
   },
-  "hetero": {
-   "name": "恋愛や性のあり方の「ふつう」",
-   "kind": "pressure",
+  "ai_jobs": {
+   "name": "AIに仕事を取られる不安",
+   "kind": "candidate",
    "jp": {
     "n": 2,
-    "tone": 5.26,
+    "tone": 2.66,
     "trend": [
-     6,
-     4,
-     5,
-     3,
+     0,
+     0,
      9,
-     3,
+     2,
+     1,
+     2,
      2
     ]
    },
@@ -299,8 +427,38 @@
      0
     ]
    },
-   "score7": 32,
-   "is_new": false
+   "score7": 16
+  },
+  "precarious": {
+   "name": "働き方による上下の見方",
+   "kind": "pressure",
+   "jp": {
+    "n": 6,
+    "tone": 2.29,
+    "trend": [
+     3,
+     0,
+     1,
+     0,
+     3,
+     0,
+     6
+    ]
+   },
+   "ref": {
+    "n": 0,
+    "tone": null,
+    "trend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "score7": 13
   },
   "gender_gap": {
    "name": "男女の格差",
@@ -309,12 +467,12 @@
     "n": 0,
     "tone": null,
     "trend": [
-     7,
      3,
      1,
      4,
      1,
      3,
+     0,
      0
     ]
    },
@@ -331,23 +489,20 @@
      0
     ]
    },
-   "score7": 19,
-   "is_new": false
-  }
- },
- "candidates": {
-  "flaming": {
-   "name": "ネットでの炎上・集団での攻撃",
+   "score7": 12
+  },
+  "caregiving": {
+   "name": "介護の負担",
    "kind": "candidate",
    "jp": {
     "n": 1,
-    "tone": 0.66,
+    "tone": 0.89,
     "trend": [
-     1,
-     12,
-     1,
+     2,
      3,
-     1,
+     2,
+     3,
+     0,
      0,
      1
     ]
@@ -365,7 +520,7 @@
      0
     ]
    },
-   "score7": 19
+   "score7": 11
   },
   "overwork": {
    "name": "長時間労働・働きすぎ",
@@ -374,230 +529,13 @@
     "n": 0,
     "tone": null,
     "trend": [
-     12,
      2,
      1,
      2,
      2,
-     0,
-     0
-    ]
-   },
-   "ref": {
-    "n": 0,
-    "tone": null,
-    "trend": [
-     0,
-     0,
-     0,
-     0,
      0,
      0,
      0
-    ]
-   },
-   "score7": 19
-  },
-  "marital": {
-   "name": "結婚・出産へのプレッシャー",
-   "kind": "pressure",
-   "jp": {
-    "n": 7,
-    "tone": 0.32,
-    "trend": [
-     2,
-     0,
-     5,
-     2,
-     1,
-     1,
-     7
-    ]
-   },
-   "ref": {
-    "n": 0,
-    "tone": null,
-    "trend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "score7": 18
-  },
-  "ai_jobs": {
-   "name": "AIに仕事を取られる不安",
-   "kind": "candidate",
-   "jp": {
-    "n": 2,
-    "tone": 3.08,
-    "trend": [
-     4,
-     0,
-     0,
-     9,
-     2,
-     1,
-     2
-    ]
-   },
-   "ref": {
-    "n": 0,
-    "tone": null,
-    "trend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "score7": 18
-  },
-  "caregiving": {
-   "name": "介護の負担",
-   "kind": "candidate",
-   "jp": {
-    "n": 0,
-    "tone": null,
-    "trend": [
-     7,
-     2,
-     3,
-     2,
-     3,
-     0,
-     0
-    ]
-   },
-   "ref": {
-    "n": 0,
-    "tone": null,
-    "trend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "score7": 17
-  },
-  "isolation": {
-   "name": "ひとりぼっち・居場所のなさ",
-   "kind": "pressure",
-   "jp": {
-    "n": 7,
-    "tone": 1.4,
-    "trend": [
-     2,
-     0,
-     1,
-     0,
-     1,
-     3,
-     7
-    ]
-   },
-   "ref": {
-    "n": 0,
-    "tone": null,
-    "trend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "score7": 14
-  },
-  "precarious": {
-   "name": "働き方による上下の見方",
-   "kind": "pressure",
-   "jp": {
-    "n": 0,
-    "tone": null,
-    "trend": [
-     2,
-     3,
-     0,
-     1,
-     0,
-     3,
-     0
-    ]
-   },
-   "ref": {
-    "n": 0,
-    "tone": null,
-    "trend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "score7": 9
-  },
-  "objectify": {
-   "name": "性的な目で見られること",
-   "kind": "pressure",
-   "jp": {
-    "n": 1,
-    "tone": -2.25,
-    "trend": [
-     2,
-     1,
-     0,
-     2,
-     1,
-     1,
-     1
-    ]
-   },
-   "ref": {
-    "n": 0,
-    "tone": null,
-    "trend": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "score7": 8
-  },
-  "fraud": {
-   "name": "詐欺の被害",
-   "kind": "candidate",
-   "jp": {
-    "n": 1,
-    "tone": -4.46,
-    "trend": [
-     0,
-     1,
-     1,
-     2,
-     0,
-     2,
-     1
     ]
    },
    "ref": {
@@ -615,19 +553,19 @@
    },
    "score7": 7
   },
-  "dv": {
-   "name": "家庭の中の暴力",
+  "fraud": {
+   "name": "詐欺の被害",
    "kind": "candidate",
    "jp": {
     "n": 0,
     "tone": null,
     "trend": [
-     0,
-     0,
      1,
+     1,
+     2,
      0,
-     0,
-     0,
+     2,
+     1,
      0
     ]
    },
@@ -644,7 +582,69 @@
      0
     ]
    },
-   "score7": 1
+   "score7": 7
+  },
+  "objectify": {
+   "name": "性的な目で見られること",
+   "kind": "pressure",
+   "jp": {
+    "n": 0,
+    "tone": null,
+    "trend": [
+     1,
+     0,
+     2,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "ref": {
+    "n": 0,
+    "tone": null,
+    "trend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "score7": 6
+  },
+  "dv": {
+   "name": "家庭の中の暴力",
+   "kind": "candidate",
+   "jp": {
+    "n": 1,
+    "tone": -4.69,
+    "trend": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "ref": {
+    "n": 0,
+    "tone": null,
+    "trend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "score7": 2
   },
   "service": {
    "name": "お客からのいやがらせ（カスハラ）",
@@ -678,29 +678,35 @@
    "score7": 0
   }
  },
- "swap": null,
+ "swap": {
+  "in": "flaming",
+  "out": "gender_gap",
+  "date": "2027-01-01",
+  "in_name": "ネットでの炎上・集団での攻撃",
+  "out_name": "男女の格差"
+ },
  "totals": {
-  "jp": 1169,
-  "ref": 5
+  "jp": 1071,
+  "ref": 10
  },
  "totals_trend": {
   "jp": [
-   2236,
    1278,
    1038,
    1637,
    1391,
    1224,
-   1169
+   1169,
+   1071
   ],
   "ref": [
-   3,
    7,
    4,
    8,
    3,
    4,
-   5
+   5,
+   10
   ]
  }
 }

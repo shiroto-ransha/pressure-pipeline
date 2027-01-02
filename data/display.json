@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "prev_keys": [
   "inequality",
   "scarcity",
@@ -16,7 +16,7 @@
   "inequality",
   "scarcity",
   "ethnic",
-  "gender_gap",
+  "flaming",
   "disability",
   "elderly",
   "harass",
@@ -24,8 +24,16 @@
   "childcare",
   "hetero"
  ],
- "swap": null,
+ "swap": {
+  "in": "flaming",
+  "out": "gender_gap"
+ },
  "history": [
+  {
+   "date": "2027-01-01",
+   "in": "flaming",
+   "out": "gender_gap"
+  },
   {
    "date": "2026-12-30",
    "in": "gender_gap",
